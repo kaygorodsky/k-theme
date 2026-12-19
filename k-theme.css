@@ -3680,3 +3680,50 @@ html body .l-top_menu-v2 .icon-characters::before{
 html body .l-top_menu-v2 .submenu>a::before{width:20px;height:20px;font-size:20px}
 html body .b-subposter-action.fav-remove::before{color:#f56309}
 }
+
+/* k-theme 1.7 | User lists: native multi-select and score range */
+@media(min-width:1025px){
+ body.p-user_rates-index .menu-slide-inner>.l-menu:has(>.c-filters){display:flex;flex-direction:column;min-width:0}
+ body.p-user_rates-index .l-menu>.c-filters{order:-1}
+}
+body.p-user_rates-index .l-menu>.c-filters{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;overflow:visible;margin:0 0 16px;padding:12px;box-sizing:border-box;background:#fff;border:1px solid #e5e5e5;border-radius:12px;min-width:0}
+S>.block:not(.sortings){order:2;margin:3px 0 0;padding:12px 0 0;border:0;border-top:1px solid #eee;box-shadow:none}
+S>.c-filters-head{display:flex;align-items:center;justify-content:space-between;margin:0;padding:0;line-height:22px;color:#242629;font-size:16px}
+S>.c-filters-head .misc-links{position:static;float:none;margin:0;font-size:12px}
+S>.c-filters-head a{color:#bd4300;text-decoration:none}
+body.p-user_rates-index .l-menu>.c-filters .c-ms-field{margin:0;min-width:0;position:relative}
+body.p-user_rates-index .l-menu>.c-filters .c-ms-title{font:500 13px/18px var(--font-main);color:#454b52;margin:0 0 4px}
+body.p-user_rates-index .l-menu>.c-filters .c-ms-field:has(>.c-ms:is([data-field=mylist],[data-field=status]))>.c-ms-title{font-size:0}
+body.p-user_rates-index .l-menu>.c-filters .c-ms-field:has(>.c-ms[data-field=mylist])>.c-ms-title::before{content:"В списке";font-size:13px}
+body.p-user_rates-index .l-menu>.c-filters .c-ms-field:has(>.c-ms[data-field=status])>.c-ms-title::before{content:"Статус релиза";font-size:13px}
+body.p-user_rates-index .l-menu>.c-filters :is(.c-filter-select,.c-ms-control,.c-score-input,.c-ms-search){
+ width:100%;max-width:100%;min-width:0;box-sizing:border-box;background-color:#fff;border:1px solid #dcdfe3;border-radius:8px;
+ font:400 13px/18px var(--font-main);color:#242629;min-height:36px;height:auto;padding:7px 9px;box-shadow:none
+}
+body.p-user_rates-index .l-menu>.c-filters .c-ms-control{display:flex;align-items:center;gap:6px;cursor:pointer}
+body.p-user_rates-index .l-menu>.c-filters .c-ms-placeholder{color:#727780}
+body.p-user_rates-index .l-menu>.c-filters .c-ms-chips{display:flex;align-items:center;gap:4px;flex-wrap:wrap;min-width:0;flex:1}
+body.p-user_rates-index .l-menu>.c-filters .c-ms-caret{flex:none}
+body.p-user_rates-index .l-menu>.c-filters .c-ms-control:has(.c-ms-chip){padding:4px 7px;border-color:#ffae72}
+body.p-user_rates-index .l-menu>.c-filters :is(.c-ms-control,.c-filter-select,.c-score-input,.c-ms-search):is(:focus-visible,[aria-expanded=true]){outline:2px solid #ff8739;outline-offset:1px}
+body.p-user_rates-index .l-menu>.c-filters .c-ms-chip{display:inline-flex;align-items:center;gap:4px;max-width:100%;box-sizing:border-box;border:0;background:#fff0df;color:#a33c00;border-radius:6px;padding:2px 5px;line-height:21px;font-size:12px}
+body.p-user_rates-index .l-menu>.c-filters .c-ms-chip-text{min-width:0;overflow-wrap:anywhere;white-space:normal;line-height:17px}
+body.p-user_rates-index .l-menu>.c-filters :is(.c-ms-chip-sign,.c-ms-chip-x){color:inherit;flex:none;font-weight:600}
+body.p-user_rates-index .l-menu>.c-filters .c-ms-chip-x{cursor:pointer;padding-inline:3px;font-size:16px}
+body.p-user_rates-index .l-menu>.c-filters .c-ms-dropdown:not([hidden]){position:static!important;inset:auto!important;transform:none!important;margin:6px 0 0;box-sizing:border-box;width:100%!important;min-width:0!important;max-width:100%;background:#fff;padding:5px;border:1px solid #dedfe3;border-radius:9px;box-shadow:0 3px 10px #2426290a;max-height:none;overflow:visible}
+body.p-user_rates-index .l-menu>.c-filters .c-ms-dropdown .c-ms-search{margin:0 0 5px;background:#f6f7f8}
+body.p-user_rates-index .l-menu>.c-filters .c-ms-options{margin:0;padding:0;overflow-y:auto;max-height:min(260px,38vh);scrollbar-width:thin;overscroll-behavior:contain}
+body.p-user_rates-index .l-menu>.c-filters .c-ms-option{padding:7px 5px;white-space:normal;overflow-wrap:anywhere;line-height:18px;font-size:13px;border-radius:5px;cursor:pointer}
+body.p-user_rates-index .l-menu>.c-filters .c-ms-option:is(:hover,.is-on,[aria-selected=true]){background:#fff0df;color:#a33c00}
+body.p-user_rates-index .l-menu>.c-filters :is(.c-ms-option,.c-ms-chip):is(.is-off,[data-state=off]){background:#ffe9e8;color:#ad2822;text-decoration:line-through}
+body.p-user_rates-index .l-menu>.c-filters .c-ms-option-mark{flex:none}
+body.p-user_rates-index .l-menu>.c-filters .c-score-inputs,body.p-user_rates-index .l-menu>.c-filters .c-score-presets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+body.p-user_rates-index .l-menu>.c-filters .c-score-presets{margin-top:6px}
+body.p-user_rates-index .l-menu>.c-filters .c-score-preset{display:block;font:500 12px/18px var(--font-main);padding:5px 0;border:0;border-radius:6px;text-align:center;background:#f5f6f7;color:#464b52;cursor:pointer}
+body.p-user_rates-index .l-menu>.c-filters .c-score-preset:is(.active,.selected,.is-active,:hover){background:#ffead8;color:#ad3b00}
+body.p-user_rates-index .l-menu>.c-filters [hidden]{display:none!important}
+@media(max-width:767px){
+ body.p-user_rates-index .l-menu>.c-filters :is(.c-filter-select,.c-ms-control,.c-score-input,.c-ms-search){min-height:42px;font-size:16px}
+ body.p-user_rates-index .l-menu>.c-filters .c-ms-option{padding-block:10px;font-size:14px}
+ body.p-user_rates-index .l-menu>.c-filters .c-score-preset{padding-block:9px}
+}
