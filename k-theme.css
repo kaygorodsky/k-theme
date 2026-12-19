@@ -2820,3 +2820,140 @@ width:auto;min-height:0;padding:0;margin:0;background:none;border:0}
 }
 
 body#profiles_show .l-footer::before{content:"k-theme"}
+/* k-theme | Tangerine 1.1 */
+:root {
+  --k-ink:#292b30; --k-muted:#60656d; --k-heading:#a74200;
+  --iv-heading:var(--k-heading); --color-link:#aa4200; --color-primary:#be4900;
+  --color-primary-hovered:#ac4100; --color-link-hover:#913300;
+  --color-primary-reduced:#ffcc96;
+  --k-orange-10:#be4900;
+  --k-orange-9:#eb7120;
+  --k-orange-8:#f88935;
+  --k-orange-7:#ff9e4f;
+  --k-orange-6:#ffb36b;
+  --k-orange-5:#ffc58b;
+  --k-orange-4:#ffd3a6;
+  --k-orange-3:#ffdfbe;
+  --k-orange-2:#ffead5;
+  --k-orange-1:#fff2e6;
+}
+body .l-page :is(.b-entry-info,.list-groups,.b-animes-menu,.c-about,.b-table,.b-comment .body,.b-review-topic .body,.b-menu-line) {
+  font:400 14px/1.5 var(--font-main);color:var(--k-ink);
+}
+body .l-page :is(.subheadline,.midheadline,.mischeadline,.headline),
+body .l-page :is(.subheadline,.midheadline,.mischeadline,.headline)>a,
+body.p-db_entries-show .b-db_entry>.c-about .contest_winners .medal::after,
+body.p-db_entries-show .c-info-right .watch-online::before {
+  font:500 15px/21px var(--font-main)!important;
+  color:var(--k-heading)!important;text-transform:none!important;letter-spacing:normal!important;
+  background:transparent!important;
+}
+body .l-page :is(.headline,.midheadline,.subheadline)>a:hover {font-weight:500!important}
+body .l-page :is(.b-breadcrumbs,.b-status-line,.b-comment time,.b-review-topic time) {
+  font:400 12px/18px var(--font-main);color:var(--k-muted)
+}
+/* Keep the number in its own column even on very short bars. */
+body .bar.horizontal .line:nth-child(1) {--k-fill:var(--k-orange-10)}
+body .bar.horizontal .line:nth-child(2) {--k-fill:var(--k-orange-9)}
+body .bar.horizontal .line:nth-child(3) {--k-fill:var(--k-orange-8)}
+body .bar.horizontal .line:nth-child(4) {--k-fill:var(--k-orange-7)}
+body .bar.horizontal .line:nth-child(5) {--k-fill:var(--k-orange-6)}
+body .bar.horizontal .line:nth-child(6) {--k-fill:var(--k-orange-5)}
+body .bar.horizontal .line:nth-child(7) {--k-fill:var(--k-orange-4)}
+body .bar.horizontal .line:nth-child(8) {--k-fill:var(--k-orange-3)}
+body .bar.horizontal .line:nth-child(9) {--k-fill:var(--k-orange-2)}
+body .bar.horizontal .line:nth-child(10) {--k-fill:var(--k-orange-1)}
+body .l-page .bar.horizontal .line {
+  display:flex;align-items:center;gap:7px;line-height:20px;margin:0 0 4px;min-height:20px;
+}
+body .l-page .bar.horizontal .line .x_label {
+  order:2;float:none;width:auto;min-width:16px;max-width:44%;margin:0;
+  text-align:right;font:400 12px/18px var(--font-main);overflow-wrap:anywhere;
+}
+body .l-page .bar.horizontal .line .bar-container {
+  position:relative;flex:1;min-width:0;margin:0 52px 0 0;padding:0;overflow:visible;height:16px;
+  background:#f6f6f7;border-radius:5px;
+}
+body .l-page .bar.horizontal .line>.bar-container>.bar {
+  position:static;overflow:visible;height:16px;min-width:0;
+  background:var(--k-fill,#fff2e6)!important;
+}
+body .l-page .bar.horizontal .line .bar-container .bar .value {
+  display:block!important;position:absolute;inset:-2px -52px auto auto;
+  width:50px;float:none;padding:0;margin:0;text-align:right;white-space:nowrap;
+  font:500 12px/20px var(--font-main)!important;font-variant-numeric:tabular-nums!important;
+  color:#35373c!important;opacity:1;visibility:visible;
+}
+body .l-page .bar.horizontal:has(.line:nth-child(6)) .x_label {width:18px}
+body .l-page .bar.horizontal:not(:has(.line:nth-child(6))) .x_label {width:40%}
+body .l-page .bar.horizontal .line .bar-container .bar .value:empty {display:none!important}
+body .l-page .bar.horizontal .line .bar-container .bar[style*="width: 0%"] {min-width:0}
+body.p-db_entries-show .b-db_entry>.c-image .b-add_to_list .trigger .text {font-size:12px}
+body.p-db_entries-show .l-page .b-db_entry>.c-image .c-actions {margin-bottom:0}
+body.p-db_entries-show .l-page .b-db_entry>.c-description {margin-top:16px}
+body.p-db_entries-show .l-page .c-info-right .watch-online>.line:first-child {margin:0 0 12px;font:500 15px/21px var(--font-main);color:var(--k-heading);text-transform:none}
+/* Lists */
+body.p-user_rates-index .list-groups>header {
+  margin:16px 0 0;padding:12px 14px;border:1px solid var(--iv-edge);border-radius:10px 10px 0 0;background:white;
+}
+body.p-user_rates-index .list-groups>header .subheadline,
+body.p-user_rates-index .list-groups>header .collapse {
+  margin:0!important;padding:0!important;line-height:21px!important;
+}
+body.p-user_rates-index .list-groups>header .collapse,body.p-user_rates-index .list-groups>header .collapse a {
+  font:500 13px/21px var(--font-main)!important;
+}
+body.p-user_rates-index table.b-table.list-lines {
+  width:100%;margin:0;padding:0;border-collapse:separate;border-spacing:0;border-top:0;border-radius:0 0 10px 10px;
+}
+body.p-user_rates-index .list-lines tr.user_rate td,
+body.p-user_rates-index .list-lines thead th {
+  vertical-align:middle;padding:7px 6px;font:400 14px/20px var(--font-main);
+  font-variant-numeric:tabular-nums;border-bottom:1px solid #f1f1f2;
+}
+body.p-user_rates-index .list-lines thead th {font-size:13px;font-weight:500;background:#f8f8f9}
+body.p-user_rates-index .list-lines :is(th,td) a,
+body.p-user_rates-index .list-lines .name :is(.name-ru,.name-en) {
+  font:inherit!important;letter-spacing:normal;
+}
+body.p-user_rates-index .list-lines .name {overflow-wrap:anywhere;text-align:left}
+body.p-user_rates-index .list-lines :is(.index,.num) {white-space:nowrap;text-align:center}
+body.p-user_rates-index .list-groups .summary {font:400 13px/20px var(--font-main);margin:10px 0 16px}
+@media(max-width:600px){
+ body.p-user_rates-index .list-lines tr.user_rate td,body.p-user_rates-index .list-lines thead th {padding:6px 3px;font-size:12px}
+ body.p-user_rates-index .list-groups {overflow-x:auto}
+}
+/* Entry pages */
+body.p-db_entries-show .l-page .b-db_entry :is(.c-info-left,.c-description,.contest_winners,.watch-online),body.p-db_entries-show .l-page .b-db_entry>.c-image,
+body.p-db_entries-show .l-page :is(.b-favoured,.menu-topics-block,.c-screenshots,.c-videos,.c-characters,.cc-related-authors>.c-column) {
+  box-sizing:border-box;min-width:0;padding:var(--iv-pad);
+  background:#fff;border:1px solid var(--iv-edge);border-radius:var(--iv-radius);
+  margin-block:0 var(--iv-gap);
+}
+body.p-db_entries-show .l-page .b-db_entry .c-info-left .b-entry-info,
+body.p-db_entries-show .l-page .b-db_entry .c-image .c-poster,
+body.p-db_entries-show .l-page .b-db_entry :is(.c-image,.c-info-left,.c-description)>.block {
+  border:none!important;box-shadow:none!important;padding:0!important;margin:0!important;
+}
+body.p-db_entries-show .b-db_entry .c-image {align-self:start}
+body.p-db_entries-show .b-db_entry .c-image .b-user_rate {margin:12px 0 0}
+body.p-db_entries-show .b-db_entry .c-info-right>.block:has(+.b-top_rank){
+  margin-bottom:0;border-bottom:0;border-radius:12px 12px 0 0;
+}
+body.p-db_entries-show .b-db_entry .c-info-right>.block+.b-top_rank {
+  border:1px solid var(--iv-edge);border-top:0;border-radius:0 0 12px 12px;
+  background:#fff;padding:0 var(--iv-pad) var(--iv-pad);margin:0 0 var(--iv-gap)
+}
+body.p-db_entries-show .l-page :is(.b-db_entry,.b-animes-menu,.cc-related-authors,.cc-characters,.c-videos,.c-screenshots) .subheadline,
+body.p-db_entries-show .b-db_entry>.c-about .contest_winners .medal::after,
+body.p-db_entries-show .c-info-right .watch-online::before {
+  display:block;margin:0 0 12px!important;padding:0!important;min-height:21px;height:auto;
+}
+body.p-db_entries-show .l-page .subheadline>a {padding:0!important;margin:0!important;vertical-align:top}
+body.p-db_entries-show .b-db_entry>.c-about .contest_winners .medal {margin:0;float:none}
+body.p-db_entries-show .c-info-right .contest_winners .winners,
+body.p-db_entries-show .c-info-right .contest_winners .winners a {font:400 14px/22px var(--font-main)}
+body.p-db_entries-show .b-entry-info .line {line-height:22px;margin-bottom:4px}
+body.p-db_entries-show .b-entry-info .line:last-child {margin-bottom:0}
+
+body.p-db_entries-show .b-db_entry .c-info-left {align-self:start}
