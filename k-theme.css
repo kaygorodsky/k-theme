@@ -3255,3 +3255,94 @@ body.p-db_entries-show .l-page .resources-loader>:last-child {margin-bottom:0!im
   body.p-animes-show .l-page .menu-slide-inner>.l-content>.block>.resources-loader {padding-bottom:16px;box-sizing:border-box}
   body.p-animes-show .l-page .menu-slide-inner>.l-content>.subheadline {margin-inline:0;padding-inline:0}
 }
+/* k-theme 1.5 | independent title columns */
+body.p-db_entries-show .l-page .cc-related-authors>.c-column>.cc:has(>.b-db_entry-variant-list_item) {
+ align-items:flex-start!important;min-height:0!important;max-height:none!important;
+}
+body.p-db_entries-show .l-page .cc-related-authors>.c-column>.cc>.b-db_entry-variant-list_item {
+ height:auto!important;min-height:0!important;align-self:start;
+}
+body.p-db_entries-show .l-page .cc-related-authors>.c-authors>.cc>.b-db_entry-variant-list_item {
+ flex:1 0 min(90%,265px);max-width:100%;
+}
+body.p-db_entries-show .l-page .cc-related-authors .b-db_entry-variant-list_item>.info .line.multiline,
+body.p-db_entries-show .l-page .cc-related-authors .b-db_entry-variant-list_item>.info .line.multiline>.value {
+ display:flex;flex-flow:row wrap;align-items:baseline;gap:4px;float:none;
+ width:auto;margin:0;padding:0;white-space:normal;
+}
+body.p-db_entries-show .cc-related-authors .c-authors .line.multiline .key {display:none}
+body.p-db_entries-show .cc-related-authors .info .line.multiline>.value>.b-tag {
+ display:inline-flex;min-height:0;margin:0!important;padding:2px 6px!important;
+ background:#fff4ea;color:#713d1c;border:0;line-height:16px!important;
+}
+body.p-db_entries-show .cc-related-authors .c-column .info .user_rate-container:empty {display:none}
+body.p-db_entries-show .cc-related-authors .c-column .info .user_rate-container {min-height:0;height:auto}
+body.p-db_entries-show .cc-related-authors .c-column .info .b-add_to_list {margin-bottom:0}
+@media(min-width:1050px) {
+  /* Legacy layout also handles the blue watch widget. */
+  body.p-animes-show .l-page .menu-slide-inner .c-info-right>.b-watch_banner {grid-row:7;margin:0 0 10px}
+}
+@supports (top:anchor(--k-end bottom)) {
+@media(min-width:1050px) {
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2)) {
+    --rail:clamp(264px,23vw,300px);
+    --votes:calc(65px + 17px * var(--k-lines,10));--lists:198px;
+    position:relative!important;display:block!important;box-sizing:border-box;
+    padding:0 calc(var(--rail) + 16px) 0 0!important;overflow:visible!important;
+    anchor-scope:--k-end,--k-score;
+  }
+  body.p-animes-show .menu-slide-inner:has(>.l-menu>.b-animes-menu>.block:first-child>.bar>.line:nth-child(1):last-child){--k-lines:1}
+  body.p-animes-show .menu-slide-inner:has(>.l-menu>.b-animes-menu>.block:first-child>.bar>.line:nth-child(2):last-child){--k-lines:2}
+  body.p-animes-show .menu-slide-inner:has(>.l-menu>.b-animes-menu>.block:first-child>.bar>.line:nth-child(3):last-child){--k-lines:3}
+  body.p-animes-show .menu-slide-inner:has(>.l-menu>.b-animes-menu>.block:first-child>.bar>.line:nth-child(4):last-child){--k-lines:4}
+  body.p-animes-show .menu-slide-inner:has(>.l-menu>.b-animes-menu>.block:first-child>.bar>.line:nth-child(5):last-child){--k-lines:5}
+  body.p-animes-show .menu-slide-inner:has(>.l-menu>.b-animes-menu>.block:first-child>.bar>.line:nth-child(6):last-child){--k-lines:6}
+  body.p-animes-show .menu-slide-inner:has(>.l-menu>.b-animes-menu>.block:first-child>.bar>.line:nth-child(7):last-child){--k-lines:7}
+  body.p-animes-show .menu-slide-inner:has(>.l-menu>.b-animes-menu>.block:first-child>.bar>.line:nth-child(8):last-child){--k-lines:8}
+  body.p-animes-show .menu-slide-inner:has(>.l-menu>.b-animes-menu>.block:first-child>.bar>.line:nth-child(9):last-child){--k-lines:9}
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2))>.l-content,body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2))>.l-content>.block:has(>.b-db_entry) {
+    display:block!important;position:static!important;float:none!important;
+    margin:0!important;width:100%!important;max-width:none;padding:0;overflow:visible!important;
+  }
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2))>.l-content>.block>.b-db_entry {
+    display:grid!important;grid-template-columns:clamp(210px,19vw,232px) minmax(0,1fr);
+    grid-template-rows:auto auto;gap:16px;position:static!important;overflow:visible;
+    margin:0 0 16px!important;padding:0;width:100%;align-items:start;
+  }
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2))>.l-content>.block>.b-db_entry>.c-image {grid-area:1/1!important;margin:0!important}
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2))>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-left {grid-area:1/2!important;margin:0!important}
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2))>.l-content>.block>.b-db_entry>.c-description {grid-area:2/1/3/3!important;margin:0!important}
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2))>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right {
+    display:flex!important;position:absolute!important;inset:0 0 auto auto!important;
+    width:var(--rail)!important;max-width:none;flex-flow:column nowrap;
+    margin:0!important;padding:0;gap:0;anchor-name:--k-end;
+  }
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2)) .b-db_entry>.c-about>.cc>.c-info-right>.block:has(.scores):not(:has(+.b-top_rank)),
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2)) .b-db_entry>.c-about>.cc>.c-info-right>.b-top_rank {
+    anchor-name:--k-score;margin-bottom:calc(var(--votes) + var(--lists) + 30px)!important;
+  }
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2))>.l-menu {
+    display:block!important;position:absolute!important;inset:auto 0 auto auto!important;
+    top:anchor(--k-score bottom)!important;bottom:anchor(--k-end bottom)!important;width:var(--rail)!important;float:none;
+    padding:0;margin:0!important;overflow:visible!important;height:auto!important;
+  }
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2))>.l-menu::before {content:""!important;display:block!important;height:100%;width:100%}
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2))>.l-menu>.b-animes-menu {display:contents!important}
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2))>.l-menu>.b-animes-menu>.block:nth-child(-n+2) {
+    position:absolute!important;left:0;top:10px;
+    height:var(--votes);margin:0!important;overflow:auto;scrollbar-width:thin;
+  }
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2))>.l-menu>.b-animes-menu>.block:nth-child(2) {
+    top:calc(var(--votes) + 20px);height:var(--lists);
+  }
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2))>.l-menu>.b-animes-menu>.block:first-child .line {display:flex;align-items:center;margin:0 0 1px!important;min-height:16px;line-height:16px}
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2))>.l-menu>.b-animes-menu>.block:first-child .line .x_label {width:18px;max-width:none;line-height:16px;font-size:11px}
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2))>.l-menu>.b-animes-menu>.block:first-child .line .bar-container {width:auto;flex:1;margin:0 52px 0 0;height:14px}
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2))>.l-menu>.b-animes-menu>.block:first-child .line .bar-container>.bar {height:14px}
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2))>.l-menu>.b-animes-menu>.block:first-child .line .bar-container>.bar>.value {right:-52px;top:-3px}
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2))>.l-menu>.b-animes-menu>.block:nth-child(2) .total-rates {font-size:12px;margin:6px 0 0}
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2)) .resources-loader {padding-bottom:0!important;margin:0 0 16px!important}
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2)) .resources-loader>.block:last-of-type {margin-bottom:0!important}
+  body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2)) .c-info-right .b-watch_banner {display:block;max-width:100%;box-sizing:border-box}
+}
+}
