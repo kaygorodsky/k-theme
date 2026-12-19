@@ -3728,8 +3728,8 @@ body.p-user_rates-index .l-menu>.c-filters [hidden]{display:none!important}
  body.p-user_rates-index .l-menu>.c-filters .c-score-preset{padding-block:9px}
 }
 
-/* k-theme 1.8 | Anime library. Keep native group visibility and filtering. */
-body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) {display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:12px;align-items:center;min-width:0}
+/* k-theme 1.9 | Anime library. Keep native group visibility and filtering. */
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) {display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:10px;align-items:center;min-width:0}
 body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"])>.block:has(>.menu-slide-outer),body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .menu-slide-outer:has(>.menu-slide-inner),body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .menu-slide-inner,body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .menu-slide-inner>.l-content,body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .menu-slide-inner>.l-menu:has(>.c-filters){display:contents!important}
 body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .menu-toggler,body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .menu-slide-inner::after,body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .l-content::after,body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .l-menu::after,body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .l-content>.subheadline {display:none!important}
 body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"])>.head{grid-column:2;grid-row:1;margin:0!important;padding:0;min-width:0}
@@ -3741,7 +3741,7 @@ body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/ani
 body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .b-list_switchers{display:flex;gap:4px;padding:3px;background:#f4f5f6;border-radius:10px}
 body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .switcher{margin:0;border-radius:7px}
 body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .switcher.selected{color:#c44800;background:#fff0df}
-body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .l-content>.mylist{grid-column:1/-1;order:1;display:flex!important;position:static!important;width:100%!important;min-width:0;overflow-x:auto;scrollbar-width:thin;align-items:center;gap:4px;padding:0;margin:0!important;float:none;border-radius:0;border-bottom:1px solid #eee}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .l-content>.mylist{grid-column:1/-1;order:0;display:flex!important;position:static!important;width:100%!important;min-width:0;overflow-x:auto;scrollbar-width:thin;align-items:center;gap:4px;padding:0;margin:0!important;float:none;border-radius:0;border-bottom:1px solid #eee}
 body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .l-content>.mylist a{display:inline-flex!important;align-items:center;justify-content:center;flex:1 0 auto;gap:4px;position:static;padding:9px 10px;margin:0;font:500 14px/21px var(--font-main)!important;color:#45484e;border:0;border-bottom:3px solid transparent;border-radius:0;white-space:nowrap;text-decoration:none}
 body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .mylist a[data-id=completed]{order:-1}
 body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .mylist a:is(.selected,:hover){color:#c84800!important;border-bottom-color:#ff7215!important;background:#fff8f2}
@@ -3749,8 +3749,8 @@ body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/ani
 body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .mylist a span{position:static!important;display:inline-block;margin:0!important;padding:1px 6px!important;background:#f2f3f5!important;color:inherit!important;font:600 12px/18px var(--font-main);border-radius:7px}
 body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .mylist a.selected span{background:#ffdfc5!important}
 body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .l-menu>.mini-charts,body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .l-menu>.c-filters,body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .l-content>.b-collection_search,body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .l-content>.list-groups,body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .l-menu>.block:not(.avatar){grid-column:1/-1;min-width:0;max-width:100%;margin:0!important;box-sizing:border-box}
-body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .l-menu>.block:not(.avatar,.mini-charts){order:7;padding:12px;border:1px solid #e6e7ea;border-radius:12px}
-body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .l-menu>.mini-charts{order:2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:0!important;border:none;box-shadow:none}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .l-menu>.block:not(.avatar,.mini-charts){order:2;padding:10px 12px;border:1px solid #e6e7ea;border-radius:12px}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .l-menu>.mini-charts{order:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:0!important;border:none;box-shadow:none}
 body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .mini-charts>.block{min-width:0;margin:0!important;border:1px solid #e6e7ea;border-radius:12px;padding:12px!important;background:white}
 body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .mini-charts .line{margin-block:2px}
 body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .mini-charts .bar.horizontal{margin:0}
@@ -3833,3 +3833,51 @@ body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/ani
  body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .mylist{scroll-snap-type:x proximity}
 }
 
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"])>.head .b-breadcrumbs{display:none}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"])>.head h1{margin:0!important;padding:0;line-height:1.3}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .b-list_switchers .switcher:is(.lines,.posters){display:inline-grid;place-items:center;box-sizing:border-box;width:36px;height:36px;padding:0!important;margin:0!important;color:#595e66!important;float:none}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .b-list_switchers .switcher:is(.selected,:hover){background:#ffead8!important;color:#c34800!important}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .switcher.lines{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/list.svg")}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .switcher.posters{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/layout-grid.svg")}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .b-list_switchers .switcher:is(.lines,.posters)::before{content:""!important;display:block;width:20px;height:20px;margin:0!important;padding:0!important;background:currentColor!important;mask:var(--k-icon) center/contain no-repeat!important}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .l-menu>.block:has(>.stat-categories){align-self:stretch;box-shadow:none}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .l-menu>.block:has(>.stat-categories)>.subheadline,body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .mini-charts>.block>.subheadline{margin:0 0 7px!important;padding:0!important;line-height:20px!important}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .stat-categories{display:flex;align-items:center;flex-wrap:wrap;gap:4px 6px;margin:0;padding:0}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .stat-categories a.category{display:block;float:none;height:auto;margin:0!important;padding:2px 6px;border-radius:5px;background:#f6f7f8;font:500 12px/17px var(--font-main)!important;color:#454950!important;text-decoration:none}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .stat-categories a.category:is(.active,:hover,:focus-visible){color:#ac3900!important;background:#ffead8}
+@media(min-width:851px){
+ body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]){grid-template-columns:48px minmax(0,2fr) minmax(0,1fr) 82px}
+ body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"])>.head{grid-column:2/4}
+ body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .l-content>.subheadline-buttons{grid-column:4}
+ body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .l-menu>.block:has(>.stat-categories):has(+.block>.stat-categories){grid-column:1/3}
+ body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .l-menu>.block:has(>.stat-categories)+.block:has(>.stat-categories){grid-column:3/-1}
+}
+@media(max-width:850px){
+ body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .stat-categories{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}
+ body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .stat-categories a.category{flex:none;white-space:nowrap}
+}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .l-menu>.c-filters>.c-filters-head{display:flex;align-items:center;justify-content:space-between;margin:0!important;padding:0!important;height:auto;min-height:0;line-height:20px;border:0;box-shadow:none}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .c-filters-head>.misc-links{position:static!important;padding:0!important;margin:0 0 0 auto!important;line-height:20px}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .l-menu>.c-filters>.block:not(.sortings){order:2;border:none!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin:0!important;gap:4px 12px;background:none}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .c-filters>.block:not(.sortings) :is(.subheadline,.b-list,.b-list li,.b-list a){padding:0!important;margin:0!important;line-height:20px!important;list-style:none;border:none;float:none}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .c-filters>.block:not(.sortings) .b-list li::before,body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .c-filters>.block:not(.sortings) .b-list li::after,body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .c-ms-chip-x::before,body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .c-ms-chip-x::after{display:none!important;content:none!important}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .c-filters .c-ms-chip-x{display:inline-grid;place-items:center;position:static;width:16px;height:16px;padding:0;color:inherit;font:500 16px/16px var(--font-main);background:none;transform:none}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .c-filters .c-ms-chip{gap:3px;padding:2px 4px;line-height:18px}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .c-filters .c-ms-title{display:flex;align-items:center;margin:0 0 4px}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .c-filters .c-ms-field:has(.c-score)>.c-ms-title{margin:0}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .list-groups>header{display:flex;gap:8px;align-items:center;flex-wrap:wrap;box-sizing:border-box;width:100%;margin:0 0 8px!important;padding:3px 0!important;box-shadow:none!important;border:none!important;border-radius:0}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .list-groups>header>.collapse{position:static!important;float:none;order:1;margin:0 0 0 auto!important;transform:none;white-space:nowrap}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .list-groups>header>.collapse .action{border:none!important;text-decoration:none!important}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .list-groups>header>.subheadline{width:auto;min-width:0;flex:1;background:none;border:none}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .list-groups>.summary{margin:0 0 12px!important;padding:6px 0;background:none;box-shadow:none}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .list-groups>.summary:last-child{margin-bottom:0!important}
+
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .c-filters>.c-filters-head :is(span,a){display:inline-flex!important;align-items:center;position:static!important;float:none!important;line-height:20px!important;margin:0!important;padding:0!important;height:auto!important;min-height:0;border:0;text-decoration:none}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .c-filters>.c-filters-head a{font-size:13px!important}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .c-filters>.c-filters-head a::before,body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .c-filters>.c-filters-head a::after{content:none!important}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .c-filters>.c-filters-head{flex-wrap:nowrap;gap:8px}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .c-filters>.c-filters-head>.misc-links{margin-left:auto!important}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .c-filters>.c-filters-head::after{margin-left:0}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .c-filters>.block:not(.sortings) .subheadline{font-size:13px!important}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .list-groups>header .collapse .action{position:static!important;padding:0!important;margin:0!important}
+body.p-user_rates-index .l-page>div:has(.l-menu>.c-filters[data-base_path$="/anime"]) .c-ms-chip-x{top:auto!important;line-height:16px!important}
