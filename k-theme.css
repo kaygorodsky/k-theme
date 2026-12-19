@@ -2410,7 +2410,7 @@ body#profiles_show:has(.profile-head[data-user-id="1857368"]) .l-page { backgrou
 body#profiles_show:has(.profile-head[data-user-id="1857368"]) .l-page .profile-head {--k-height:clamp(110px,22vw,220px)}
 }
 @media all {:root {--user-background: none;}
-:root {--font-main: "Inter", "Segoe UI", Arial, sans-serif;--font-alt: var(--font-main);--border-rounded: 8px;color-scheme: light;--color-text-primary: #252525;--color-text-secondary: #626262;--color-text-hint: #676970;--color-text-disabled: #88898E;--color-link: #A65308;--color-link-hover: #713600;--color-link-active: #5B300A;--color-primary: #A65308;--color-text-on-primary: #FFFFFF;--color-primary-reduced: #FFE4BC;--color-primary-hovered: #913F00;--color-primary-pressed: #753600;--color-accent: #655488;--color-text-on-accent: #FFFFFF;--color-accent-reduced: #D6C9EC;--color-accent-fade: #ECE6F6;--color-background: #FFFFFF;--color-background-dialog: #FFFFFF;--color-surface: #FFFFFF;--color-surface-hover: #FFFFFF;--color-surface-active: #FFFFFF;--color-border: #E9E6E1;--color-menu-background: #FFFFFF;--color-menu-text-primary: #24262A;--color-menu-text-disabled: #78797F;--color-menu-icon: #555960;--color-menu-search: #FFFFFF;--color-menu-background-hover: #FFFFFF;--color-menu-background-active: #FFFFFF;--color-planned: #FFF0D6;--color-onhold: #EEEDF2;--color-watching: #E5EFFF;--color-rewatching: #E5EFFF;--color-completed: #E0F3E8;--color-dropped: #FBE5E5;--color-overlay-text-hovered: rgba(35,37,42, 0.04);--color-overlay-text-selected: rgba(35,37,42, 0.08);--color-overlay-text-pressed: rgba(35,37,42, 0.12);--color-overlay-primary-hovered: rgba(169,80,4, 0.08);--color-overlay-primary-selected: rgba(169,80,4, 0.12);--color-overlay-primary-pressed: rgba(169,80,4, 0.16);--color-overlay-accent-hovered: rgba(101,84,136, 0.08);--color-overlay-accent-selected: rgba(101,84,136, 0.12);--color-overlay-accent-pressed: rgba(101,84,136, 0.16);--color-background-translucent: #fff;--color-menu-background-fade: rgba(255,255,255,.55);--color-menu-search-fade: rgba(35,37,42,.12);font-family: "Inter", "Segoe UI", Arial, sans-serif;background-color: var(--color-background);color: var(--color-text-primary);}
+:root {--font-main: "Inter", "Segoe UI", Arial, sans-serif;--font-alt: var(--font-main);--border-rounded: 8px;color-scheme: light;--color-text-primary: #252525;--color-text-secondary: #626262;--color-text-hint: #676970;--color-text-disabled: #88898E;--color-link: #c54b00;--color-link-hover: #713600;--color-link-active: #5B300A;--color-primary: #c54b00;--color-text-on-primary: #FFFFFF;--color-primary-reduced: #ffd5b0;--color-primary-hovered: #913F00;--color-primary-pressed: #753600;--color-accent: #655488;--color-text-on-accent: #FFFFFF;--color-accent-reduced: #D6C9EC;--color-accent-fade: #ECE6F6;--color-background: #FFFFFF;--color-background-dialog: #FFFFFF;--color-surface: #FFFFFF;--color-surface-hover: #FFFFFF;--color-surface-active: #FFFFFF;--color-border: #E9E6E1;--color-menu-background: #FFFFFF;--color-menu-text-primary: #24262A;--color-menu-text-disabled: #78797F;--color-menu-icon: #555960;--color-menu-search: #FFFFFF;--color-menu-background-hover: #FFFFFF;--color-menu-background-active: #FFFFFF;--color-planned: #FFF0D6;--color-onhold: #EEEDF2;--color-watching: #E5EFFF;--color-rewatching: #E5EFFF;--color-completed: #E0F3E8;--color-dropped: #FBE5E5;--color-overlay-text-hovered: rgba(35,37,42, 0.04);--color-overlay-text-selected: rgba(35,37,42, 0.08);--color-overlay-text-pressed: rgba(35,37,42, 0.12);--color-overlay-primary-hovered: rgba(169,80,4, 0.08);--color-overlay-primary-selected: rgba(169,80,4, 0.12);--color-overlay-primary-pressed: rgba(169,80,4, 0.16);--color-overlay-accent-hovered: rgba(101,84,136, 0.08);--color-overlay-accent-selected: rgba(101,84,136, 0.12);--color-overlay-accent-pressed: rgba(101,84,136, 0.16);--color-background-translucent: #fff;--color-menu-background-fade: rgba(255,255,255,.55);--color-menu-search-fade: rgba(35,37,42,.12);font-family: "Inter", "Segoe UI", Arial, sans-serif;background-color: var(--color-background);color: var(--color-text-primary);}
 }
 #profiles_show .l-page .profile-head {--k-height: 94px;--k-row: calc(var(--k-height) + 12px);position: relative;margin-top: 0;border-top: var(--k-row) solid transparent;overflow: visible;}
 #profiles_show .l-page .profile-head::before,
@@ -2472,8 +2472,8 @@ body .b-rate .stars.score {color:#d97706}
 body .b-rate .score-value,body .bar .value {font-variant-numeric:tabular-nums}
 body .bar.horizontal .line {margin-bottom:3px}
 body .bar.horizontal .line .bar-container .bar {border-radius:5px !important}
-body .bar.horizontal .line:nth-child(odd)>.bar-container>.bar {background:#a65308}
-body .bar.horizontal .line:nth-child(even)>.bar-container>.bar {background:#ffe4bc}
+body .bar.horizontal .line:nth-child(odd)>.bar-container>.bar {background:#c54b00}
+body .bar.horizontal .line:nth-child(even)>.bar-container>.bar {background:#ffd5b0}
 body .bar.horizontal .line:nth-child(odd) .bar-container .bar .value {color:#fff !important}
 body .bar.horizontal .line:nth-child(even) .bar-container .value {color:#502b0a !important}
 body .bar.horizontal .line .bar-container>.value {color:#252525}
@@ -2491,7 +2491,7 @@ body .b-add_to_list .trigger .text .status-name {white-space:normal;overflow:vis
 body .b-add_to_list .expanded-options {border-radius:10px}
 body .b-tag,body .b-tag[href] {border-color:transparent;min-height:24px;padding:2px 10px !important}
 body .b-tag[href*="/theme/"],body .b-tag[href*="theme="] {background:#FFFFFF;color:#6d471d}
-body .b-tag[href*="/studio/"],body .b-tag[href*="studio="] {background:#ffe4bc;color:#79410b}
+body .b-tag[href*="/studio/"],body .b-tag[href*="studio="] {background:#ffd5b0;color:#b43c00}
 body[data-locale] .b-anime_status_tag.ongoing {background:#e5efff!important;color:#315d9c!important}
 body .b-db_entry .c-poster img,body .b-db_entry .c-image>.cc>img,
 body .b-db_entry .c-poster img,body .b-db_entry .c-image>img {border-radius:12px;box-shadow:0 5px 16px #39280612;}
@@ -2513,15 +2513,15 @@ body .b-review-topic .review-details .opinion.positive {background:#e0f3e8;color
 body .b-review-topic .review-details .opinion.negative {background:#fbe5e5;color:#a33e3e}
 body .b-review-topic .review-details .opinion.neutral {background:#eeedf2;color:#625b75}
 body .b-review-topic .b-height_shortener .shade {--c-shade-bottom:#fff;height:34px;background:linear-gradient(transparent,#fff 95%);}
-body .b-review-topic .b-height_shortener .expand span {background:#FFFFFF;color:#804004;border-radius:12px}
+body .b-review-topic .b-height_shortener .expand span {background:#FFFFFF;color:#b43c00;border-radius:12px}
 body .b-comment>.inner {padding-block:8px;border-color:#e9e6e1}
 body .b-comment .body a.b-mention,body .b-comment .body .b-user16 {border-radius:5px;background:#fff;color:#834000;}
 body :is(.b-quote,.b-quote-v2) {background:#FFFFFF;border:0;border-left:3px solid #d97706;border-radius:0 8px 8px 0;padding:10px 14px;}
-body .b-show_more {background:#FFFFFF;color:#804004;border-radius:9px}
+body .b-show_more {background:#FFFFFF;color:#b43c00;border-radius:9px}
 body .b-shiki_editor aside.buttons {background:#FFFFFF;border:1px solid #e1ddd6;border-bottom:0;border-radius:12px 12px 0 0;padding-inline:6px;max-height:none;}
 body .b-shiki_editor aside.buttons .editor_button {border-radius:6px}
 body .b-shiki_editor .body .editor textarea {min-height:120px;background:#fff;border:1px solid #ddd8cf;border-radius:0 0 12px 12px!important;font:400 14px/1.6 var(--font-main);box-sizing:border-box;}
-body .b-shiki_editor .body .editor textarea:focus {outline:2px solid #a65308;outline-offset:-2px;}
+body .b-shiki_editor .body .editor textarea:focus {outline:2px solid #c54b00;outline-offset:-2px;}
 #profiles_show .profile-content::after {content:"El Psy Kongroo";display:block;clear:both;text-align:center;color:#875326;letter-spacing:.13em;font:300 12px/1.5 var(--font-main);margin:24px auto 8px;}
 @media (max-width:600px) {body .l-page .b-review-topic {padding:12px}
 body .b-review-topic .review-details .name-url {flex-wrap:wrap}
@@ -2555,7 +2555,7 @@ body .l-page .b-review-topic .b-height_shortener .shade {height:34px}
 body .l-page .b-review-topic .review-details {min-width:0}
 body .l-page .b-review-topic .review-details .name-url {flex-wrap:wrap}
 body .l-page .b-review-topic .review-details .name-url .name {overflow-wrap:anywhere}
-:root { --iv-heading:#85420b; --iv-title-gap:12px; }
+:root { --iv-heading:#c34800; --iv-title-gap:12px; }
 body .l-page .block:not(.b-comment *,.b-topic *,.b-shiki_editor *)>:is(.headline,.midheadline,.subheadline,.mischeadline),
 #profiles_show .profile-head :is(.headline,.midheadline,.subheadline,.mischeadline),
 #profiles_show .profile-content :is(.headline,.midheadline,.subheadline,.mischeadline),
@@ -2618,7 +2618,7 @@ body#profiles_show:has(.profile-head[data-user-id="1857368"]) .l-footer {--k-foo
 #profiles_show .profile-head .b-stats_bar .bar>div {height:20px;line-height:20px;font-size:12px;font-weight:500;overflow:hidden;text-align:center;white-space:nowrap;min-width:0;}
 #profiles_show .profile-head .b-stats_bar .bar .first {color:white}
 #profiles_show .profile-head .stat_names {position:static!important;display:flex;flex-flow:row wrap;gap:6px;margin:8px 0 0;padding:0}
-#profiles_show .profile-head .stat_names .stat_name {display:inline-flex;align-items:center;gap:4px;padding:3px 8px;margin:0;background:#FFFFFF;border-radius:7px;color:#79410b;font:400 12px/18px var(--font-main);}
+#profiles_show .profile-head .stat_names .stat_name {display:inline-flex;align-items:center;gap:4px;padding:3px 8px;margin:0;background:#FFFFFF;border-radius:7px;color:#b43c00;font:400 12px/18px var(--font-main);}
 #profiles_show .profile-head .manga .stat_names .stat_name {background:#f2eff9;color:#584374}
 #profiles_show .profile-head .stat_name>a {margin:0;padding:0;color:inherit;line-height:18px}
 #profiles_show .profile-head .stat_name>a::before {margin:0 5px 0 0;vertical-align:middle}
@@ -2692,7 +2692,7 @@ display:flex;align-items:center;gap:4px;position:absolute;inset:auto auto 10px c
 width:auto;min-height:0;padding:0;margin:0;background:none;border:0}
 #profiles_show .profile-head .avatar .profile-actions a {box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;float:none!important;width:28px!important;height:28px!important;margin:0!important;padding:0!important;border-radius:7px}
 #profiles_show .profile-head .avatar .profile-actions a::before {font-size:17px!important;line-height:1!important}
-#profiles_show .profile-head .avatar .profile-actions a:hover {background:#fff;color:#85420b!important}
+#profiles_show .profile-head .avatar .profile-actions a:hover {background:#fff;color:#c34800!important}
 #profiles_show .profile-head>.c-info {order:1;display:flex;flex-direction:column;float:none;width:100%;margin:0;box-sizing:border-box;border-radius:var(--iv-radius);background:white;border:1px solid var(--iv-edge);padding:var(--iv-pad);gap:12px}
 #profiles_show .profile-head>.c-info:not(:has(.b-stats_bar,a)){display:none}
 #profiles_show .profile-head .c-info .c-lists-info .b-stats_bar {padding:0!important;border:none;background:none;border-radius:0}
@@ -2822,14 +2822,14 @@ width:auto;min-height:0;padding:0;margin:0;background:none;border:0}
 body#profiles_show .l-footer::before{content:"k-theme"}
 /* k-theme | Tangerine 1.1 */
 :root {
-  --k-ink:#292b30; --k-muted:#60656d; --k-heading:#a74200;
-  --iv-heading:var(--k-heading); --color-link:#aa4200; --color-primary:#be4900;
-  --color-primary-hovered:#ac4100; --color-link-hover:#913300;
-  --color-primary-reduced:#ffcc96;
-  --k-orange-10:#be4900;
-  --k-orange-9:#eb7120;
-  --k-orange-8:#f88935;
-  --k-orange-7:#ff9e4f;
+  --k-ink:#292b30; --k-muted:#60656d; --k-heading:#c34800;
+  --iv-heading:var(--k-heading); --color-link:#c34800; --color-primary:#c84b00;
+  --color-primary-hovered:#af3900; --color-link-hover:#ac3600;
+  --color-primary-reduced:#ffd5b0;
+  --k-orange-10:#f56309;
+  --k-orange-9:#ff751c;
+  --k-orange-8:#ff8a36;
+  --k-orange-7:#ff9f56;
   --k-orange-6:#ffb36b;
   --k-orange-5:#ffc58b;
   --k-orange-4:#ffd3a6;
@@ -2959,8 +2959,8 @@ body.p-db_entries-show .b-entry-info .line:last-child {margin-bottom:0}
 body.p-db_entries-show .b-db_entry .c-info-left {align-self:start}
 /* k-theme 1.2 | title pages */
 body.p-db_entries-show {
-  --color-accent:#be4900;--color-accent-reduced:#ffbd83;--color-accent-fade:#fff0df;
-  --color-text-on-accent:#fff;--color-violet:#be4900;--color-magenta:#c85113;
+  --color-accent:#c84b00;--color-accent-reduced:#ffbd83;--color-accent-fade:#fff0df;
+  --color-text-on-accent:#fff;--color-violet:#c84b00;--color-magenta:#c85113;
   --color-overlay-accent-hovered:rgba(222,94,12,.08);
   --color-overlay-accent-selected:rgba(222,94,12,.13);
   --color-overlay-accent-pressed:rgba(222,94,12,.18);
@@ -3060,7 +3060,7 @@ body.p-db_entries-show .b-reviews_navigation .navigation-node .label {
 body.p-db_entries-show .b-reviews_navigation .navigation-container .navigation-node .count {
   position:static!important;display:inline-flex!important;align-items:center;justify-content:center;
   width:auto;height:20px;min-width:20px;margin:0;padding:0 6px;border-radius:10px;
-  background:#ffeddc;color:#913300;font:500 12px/20px var(--font-main);
+  background:#ffeddc;color:#ac3600;font:500 12px/20px var(--font-main);
 }
 body.p-db_entries-show .b-reviews_navigation .navigation-node .count::before,
 body.p-db_entries-show .b-reviews_navigation .navigation-node .count::after {display:none!important}
@@ -3345,4 +3345,338 @@ body.p-db_entries-show .cc-related-authors .c-column .info .b-add_to_list {margi
   body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2)) .resources-loader>.block:last-of-type {margin-bottom:0!important}
   body.p-animes-show .l-page .menu-slide-inner:has(>.l-content>.block>.b-db_entry>.c-about>.cc>.c-info-right .scores):has(>.l-menu>.b-animes-menu>.block:nth-child(2)) .c-info-right .b-watch_banner {display:block;max-width:100%;box-sizing:border-box}
 }
+}
+
+/* k-theme 1.6 | navigation, community and title cards */
+html body .l-page .b-db_entry .c-about .cc .c-info-right>.block:has(+.b-top_rank){
+ border-bottom:0!important;border-radius:12px 12px 0 0!important;box-shadow:none!important;margin-bottom:0!important
+}
+html body .l-page .b-db_entry .c-about .cc .c-info-right>.block+.b-top_rank{
+ border:1px solid var(--iv-edge)!important;border-top:0!important;border-radius:0 0 12px 12px!important;
+ background:#fff;box-shadow:none!important;margin-top:0!important;padding:0 12px 10px!important
+}
+body .l-top_menu-v2 .menu-dropdown>.submenu{
+ width:min(262px,calc(100vw - 16px))!important;max-width:100vw!important;
+ height:auto;max-height:calc(100vh - 64px)!important;max-height:calc(100dvh - 64px)!important;
+ overflow:auto;scrollbar-width:thin;overscroll-behavior:contain;padding:5px 0;box-sizing:border-box
+}
+body .l-top_menu-v2 .menu-dropdown>.submenu::after{display:none}
+body .l-top_menu-v2 .menu-dropdown>.submenu>a{
+ display:flex;align-items:center;gap:12px;padding:6px 15px!important;margin:0!important;
+ text-indent:0!important;box-sizing:border-box;height:auto!important;min-height:34px;
+ font-size:14px;line-height:22px;white-space:normal
+}
+body .l-top_menu-v2 .menu-dropdown>.submenu>a::before{
+ position:static!important;flex:0 0 20px;margin:0!important;padding:0!important;transform:none!important
+}
+body .l-top_menu-v2 .menu-dropdown>.submenu>.legend{padding:5px 15px;margin:0;line-height:18px;font-size:11px}
+body .l-top_menu-v2 .submenu>a:hover{background:#fff3e9;color:#bd4300}
+body .l-top_menu-v2 .global-search .field,body .l-top_menu-v2 .global-search .field input{border-radius:20px!important}
+body .l-top_menu-v2 .global-search .field .hotkey-marker{right:16px}
+@media(max-width:767px){
+ body .l-top_menu-v2 .menu-dropdown>.submenu>a{min-height:42px}
+ body .l-top_menu-v2 .menu-dropdown.main>.submenu{left:0;right:auto}
+}
+body.p-topics-index .l-page :is(.b-hot_topics-v2,.l-menu>.clubs,.l-menu>.sticky-topics,.l-menu>.b-forums,.b-topic:not(.b-topic .b-topic)){
+ box-sizing:border-box;background:#fff;border:1px solid var(--iv-edge);border-radius:var(--iv-radius);
+ padding:12px!important;margin-block:0 14px!important;box-shadow:none;min-width:0
+}
+body.p-topics-index .l-page .b-hot_topics-v2{height:auto;overflow-x:auto;scrollbar-width:thin;align-items:center}
+body.p-topics-index .l-menu>.block2>.subheadline{margin:0 0 8px}
+body.p-topics-index .l-menu>.block2>:last-child{margin-bottom:0}
+body.p-topics-index .l-page .b-topic>.inner{padding:0!important}
+body.p-topics-index .l-page .b-topic::after,body .l-page .b-comment:not(:last-child)::after{content:none!important}
+body .l-page .b-comment>.inner:not(.is-editing){padding:0!important;min-height:48px}
+body .l-page .b-comment>.inner>header{padding-block:0 2px;min-height:22px;margin:0}
+body .l-page .b-comment>.inner>header img{margin-block:0!important}
+body .l-page .b-comment>.inner>.body{margin-block:0;overflow-wrap:anywhere}
+body .l-page .b-comment>.inner>.body>.b-replies{margin:4px 0 0}
+body .l-page .b-comment :is(.item-mobile,.item-quote-mobile){top:0}
+body .l-page .b-comments>.b-comment:not(.b-topic .b-comment){
+ padding:12px!important;margin-block:0 10px!important;border:1px solid var(--iv-edge);border-radius:var(--iv-radius)
+}
+body .l-page .b-topic .b-comments>.b-comment{border:0!important;box-shadow:none;padding:8px 0!important;margin:0!important}
+#profiles_show .profile-head .c-lists-info .b-stats_bar .bar .first{background:#ff7417!important;color:#361700!important}
+#profiles_show .profile-head .c-lists-info .b-stats_bar .bar .second{background:#ffab65!important;color:#361700!important}
+#profiles_show .profile-head .c-lists-info .b-stats_bar .bar .third{background:#ffdab8!important;color:#361700!important}
+/* Lucide 0.468.0 - https://github.com/lucide-icons/lucide/blob/0.468.0/LICENSE */
+@supports (mask-image:url("")) {
+html body .l-top_menu-v2 .logo-container::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/arrow-left.svg")}
+html body .b-stats_bar .compatibility a[href*="/similar/"]::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/arrow-right-left.svg")}
+html body .l-top_menu-v2 .icon-achievements::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/award.svg")}
+html body .buttons .editor-bold::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/bold.svg")}
+html body .l-top_menu-v2 .icon-ranobe::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/book.svg")}
+html body .l-top_menu-v2 .icon-manga::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/book-open.svg")}
+html body .l-top_menu-v2 .icon-calendar::before,
+html body .b-add_to_list.planned .edit::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/calendar-days.svg")}
+html body .buttons .item-apply::before,
+html body .buttons .item-request-confirm::before,
+html body .b-add_to_list.completed .edit::before,
+html body .b-image .confirm::before,
+html body .p-profiles-favorites .item-back::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/check.svg")}
+html body .l-top_menu-v2 .icon-faq::before,
+html body .b-collection-filters .b-block_list li .b-question::before,
+html body .b-shiki_editor footer .about-bb_codes::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/circle-help.svg")}
+html body .l-top_menu-v2 .icon-play::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/circle-play.svg")}
+html body .l-top_menu-v2 .menu-icon.sign_in::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/circle-user.svg")}
+html body .l-top_menu-v2 .icon-site_rules::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/clipboard-list.svg")}
+html body .b-add_to_list.on_hold .edit::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/clock.svg")}
+html body .l-top_menu-v2 .icon-characters::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/contact.svg")}
+html body .item-mobile::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/ellipsis-vertical.svg")}
+html body .buttons .item-preview::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/eye.svg")}
+html body .buttons .item-unpreview::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/eye-off.svg")}
+html body .l-top_menu-v2 .menu-icon.moderation::before,
+html body .l-top_menu-v2 .icon-moderation::before,
+html body .buttons .item-moderation::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/flag.svg")}
+html body .buttons .item-ban::before,
+html body .profile-actions .ban::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/gavel.svg")}
+html body .b-subposter-action.fav-add::before,
+html body .b-subposter-action.fav-remove:hover::before,
+html body .b-subposter-action.fav-remove::before,
+html body .b-subposter-action.fav-add:hover::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/heart.svg")}
+html body .b-status-line .section.changed_at time::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/history.svg")}
+html body .l-top_menu-v2 .icon-home::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/house.svg")}
+html body .buttons .editor-image::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/image.svg")}
+html body .l-top_menu-v2 .icon-info::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/info.svg")}
+html body .buttons .editor-italic::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/italic.svg")}
+html body .l-top_menu-v2 .icon-collections::before,
+html body .b-list_switchers .switcher.posters::before,
+html body .b-status-line .section.main .collection-size::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/layout-grid.svg")}
+html body .l-top_menu-v2 .icon-manga_list::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/library-big.svg")}
+html body .buttons .editor-link::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/link.svg")}
+html body .l-top_menu-v2 .icon-tierlists::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/list-ordered.svg")}
+html body .l-top_menu-v2 .icon-anime_list::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/list-video.svg")}
+html body .p-contests .match-day .match-link .created::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/lock.svg")}
+html body .l-top_menu-v2 .icon-sign_out::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/log-out.svg")}
+html body .l-top_menu-v2 .menu-icon.mail::before,
+html body .l-top_menu-v2 .icon-mail::before,
+html body .profile-actions .mail::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/mail.svg")}
+html body .l-top_menu-v2 .menu-icon.trigger::before,
+html body .l-top_menu-v2 .icon-other::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/menu.svg")}
+html body .profile-actions .talk::before,
+html body .b-news_line-topic .status-line .comments::before,
+html body .b-news_wall-topic .status-line .comments::before,
+html body .b-status-line .section.main .comments::before,
+html body .b-subposter-action.new_comment::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/message-square.svg")}
+html body .l-top_menu-v2 .icon-critiques::before,
+html body .b-subposter-action.new_critique::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/message-square-pen.svg")}
+html body .l-top_menu-v2 .menu-icon.forum::before,
+html body .l-top_menu-v2 .icon-forum::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/messages-square.svg")}
+html body .l-top_menu-v2 .icon-anime::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/monitor-play.svg")}
+html body .l-top_menu-v2 .icon-articles::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/newspaper.svg")}
+html body .buttons .editor-file::before,
+html body .b-subposter-action.upload::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/paperclip.svg")}
+html body .buttons .item-edit::before,
+html body .subheadline-buttons .item-edit::before,
+html body .b-image .mobile-edit::before,
+html body .b-status-line .section.created_at time::before,
+html body .p-profiles-show .about .item-edit::before,
+html body .p-user_rates-index .list-posters .user_rate .edit-user_rate::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/pencil.svg")}
+html body .b-news_wall-topic .status-line .is-pinned::before,
+html body .b-status-line .section.main .is-pinned::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/pin.svg")}
+html body .b-add_to_list .plus::before,
+html body .b-user_rate .rate-show .rate-number .item-add::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/plus.svg")}
+html body .item-quote-mobile[class]::before,
+html body .buttons .item-quote::before,
+html body .buttons .editor-quote::before,
+html body .b-quote .quoteable::before,
+html body .b-quote-v2::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/quote.svg")}
+html body .buttons .item-reply::before,
+html body .b-dialog .b-message .inner header::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/reply.svg")}
+html body .b-add_to_list.rewatching .edit::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/rotate-ccw.svg")}
+html body .buttons .item-save::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/save.svg")}
+html body .l-top_menu-v2 .menu-icon.search::before,
+html body .l-top_menu-v2 .global-search .search-marker::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/search.svg")}
+html body .l-top_menu-v2 .icon-settings::before,
+html body .profile-actions .settings::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/settings.svg")}
+html body .l-top_menu-v2 .icon-socials::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/share-2.svg")}
+html body .p-dashboards-show .v2 .headline .buttons .options::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/sliders-horizontal.svg")}
+html body .buttons .editor-smiley::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/smile.svg")}
+html body .l-top_menu-v2 .icon-recommendations::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/sparkles.svg")}
+html body .buttons .editor-strike::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/strikethrough.svg")}
+html body .buttons .item-summary::before,
+html body .p-profiles .profile-head .c-brief header h1.aliases::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/tag.svg")}
+html body .b-critique_votes .user-vote .voted-against::before,
+html body .b-footer_vote .vote-group .vote.no::before,
+html body .p-contests .match-day .match-link .loser::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/thumbs-down.svg")}
+html body .b-critique_votes .user-vote .voted-for::before,
+html body .b-footer_vote .vote-group .vote.yes::before,
+html body .p-contests .match-day .match-link .winner::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/thumbs-up.svg")}
+html body .buttons .item-delete::before,
+html body .buttons .item-delete-confirm::before,
+html body .b-add_to_list.dropped .edit::before,
+html body .b-collection_item .delete::before,
+html body .b-image .delete::before,
+html body .b-user_history-line .destroy::before,
+html body .b-user_rate-extended .rate-edit .remove::before,
+html body .p-user_rates-index .list-lines tr.edit-form .remove::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/trash-2.svg")}
+html body .l-top_menu-v2 .icon-top::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/trending-up.svg")}
+html body .l-top_menu-v2 .menu-icon.contest::before,
+html body .l-top_menu-v2 .icon-contests::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/trophy.svg")}
+html body .buttons .editor-underline::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/underline.svg")}
+html body .l-top_menu-v2 .icon-profile::before,
+html body .profile-actions .fav-remove::before,
+html body .profile-actions .fav-remove:hover::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/user.svg")}
+html body .profile-actions .fav-add::before,
+html body .b-subposter-action.invite::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/user-plus.svg")}
+html body .l-top_menu-v2 .icon-clubs::before,
+html body .l-top_menu-v2 .icon-people::before,
+html body .l-top_menu-v2 .icon-users::before,
+html body .b-stats_bar .compatibility .text:first-child::before,
+html body .b-stats_bar .compatibility .text:first-child.zero::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/users.svg")}
+html body .b-subposter-action.edit::before,
+html body .b-subposter-action.edit-alt::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/wrench.svg")}
+html body .l-top_menu-v2 .global-search .clear::before,
+html body .item-mobile.selected::before,
+html body .buttons .item-cancel::before,
+html body .buttons .item-request-reject::before,
+html body .buttons .item-delete-cancel::before,
+html body .buttons .item-moderation-cancel::before,
+html body .tooltip-inner .close::before,
+html body .b-achievements_notifier .achievement .content .name .icon::before,
+html body .b-collection_search .field .clear::before,
+html body .b-image .cancel::before,
+html body .b-input[class] .ti-tag .ti-icon-close::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/x.svg")}
+html body .l-top_menu-v2 .logo-container::before,
+html body .l-top_menu-v2 .icon-anime_list::before,
+html body .l-top_menu-v2 .icon-manga_list::before,
+html body .l-top_menu-v2 .icon-profile::before,
+html body .l-top_menu-v2 .icon-home::before,
+html body .l-top_menu-v2 .menu-icon.search::before,
+html body .l-top_menu-v2 .icon-anime::before,
+html body .l-top_menu-v2 .icon-manga::before,
+html body .l-top_menu-v2 .icon-ranobe::before,
+html body .l-top_menu-v2 .icon-clubs::before,
+html body .l-top_menu-v2 .icon-collections::before,
+html body .l-top_menu-v2 .icon-critiques::before,
+html body .l-top_menu-v2 .menu-icon.forum::before,
+html body .l-top_menu-v2 .icon-forum::before,
+html body .l-top_menu-v2 .icon-calendar::before,
+html body .l-top_menu-v2 .menu-icon.contest::before,
+html body .l-top_menu-v2 .icon-contests::before,
+html body .l-top_menu-v2 .icon-info::before,
+html body .l-top_menu-v2 .icon-socials::before,
+html body .l-top_menu-v2 .menu-icon.moderation::before,
+html body .l-top_menu-v2 .icon-moderation::before,
+html body .l-top_menu-v2 .menu-icon.mail::before,
+html body .l-top_menu-v2 .icon-mail::before,
+html body .l-top_menu-v2 .icon-achievements::before,
+html body .l-top_menu-v2 .icon-settings::before,
+html body .l-top_menu-v2 .icon-site_rules::before,
+html body .l-top_menu-v2 .icon-faq::before,
+html body .l-top_menu-v2 .icon-sign_out::before,
+html body .l-top_menu-v2 .icon-people::before,
+html body .l-top_menu-v2 .menu-icon.sign_in::before,
+html body .l-top_menu-v2 .icon-users::before,
+html body .l-top_menu-v2 .menu-icon.trigger::before,
+html body .l-top_menu-v2 .icon-other::before,
+html body .l-top_menu-v2 .icon-play::before,
+html body .l-top_menu-v2 .icon-articles::before,
+html body .l-top_menu-v2 .global-search .clear::before,
+html body .l-top_menu-v2 .global-search .search-marker::before,
+html body .item-mobile::before,
+html body .item-mobile.selected::before,
+html body .item-quote-mobile[class]::before,
+html body .buttons .item-save::before,
+html body .buttons .item-moderation::before,
+html body .buttons .item-preview::before,
+html body .buttons .item-unpreview::before,
+html body .buttons .item-quote::before,
+html body .buttons .item-reply::before,
+html body .buttons .item-edit::before,
+html body .buttons .item-delete::before,
+html body .buttons .item-delete-confirm::before,
+html body .buttons .item-apply::before,
+html body .buttons .item-request-confirm::before,
+html body .buttons .item-cancel::before,
+html body .buttons .item-request-reject::before,
+html body .buttons .item-delete-cancel::before,
+html body .buttons .item-moderation-cancel::before,
+html body .buttons .item-summary::before,
+html body .buttons .item-ban::before,
+html body .buttons .editor-bold::before,
+html body .buttons .editor-italic::before,
+html body .buttons .editor-underline::before,
+html body .buttons .editor-strike::before,
+html body .buttons .editor-link::before,
+html body .buttons .editor-image::before,
+html body .buttons .editor-quote::before,
+html body .buttons .editor-file::before,
+html body .buttons .editor-smiley::before,
+html body .subheadline-buttons .item-edit::before,
+html body .profile-actions .mail::before,
+html body .profile-actions .talk::before,
+html body .profile-actions .fav-add::before,
+html body .profile-actions .fav-remove::before,
+html body .profile-actions .fav-remove:hover::before,
+html body .profile-actions .settings::before,
+html body .profile-actions .ban::before,
+html body .tooltip-inner .close::before,
+html body .b-achievements_notifier .achievement .content .name .icon::before,
+html body .b-add_to_list .plus::before,
+html body .b-add_to_list.planned .edit::before,
+html body .b-add_to_list.on_hold .edit::before,
+html body .b-add_to_list.rewatching .edit::before,
+html body .b-add_to_list.completed .edit::before,
+html body .b-add_to_list.dropped .edit::before,
+html body .b-collection-filters .b-block_list li .b-question::before,
+html body .b-collection_item .delete::before,
+html body .b-collection_search .field .clear::before,
+html body .b-critique_votes .user-vote .voted-for::before,
+html body .b-critique_votes .user-vote .voted-against::before,
+html body .b-dialog .b-message .inner header::before,
+html body .b-footer_vote .vote-group .vote.yes::before,
+html body .b-footer_vote .vote-group .vote.no::before,
+html body .b-image .delete::before,
+html body .b-image .confirm::before,
+html body .b-image .cancel::before,
+html body .b-image .mobile-edit::before,
+html body .b-input[class] .ti-tag .ti-icon-close::before,
+html body .b-list_switchers .switcher.posters::before,
+html body .b-news_line-topic .status-line .comments::before,
+html body .b-news_wall-topic .status-line .is-pinned::before,
+html body .b-news_wall-topic .status-line .comments::before,
+html body .b-quote .quoteable::before,
+html body .b-quote-v2::before,
+html body .b-shiki_editor footer .about-bb_codes::before,
+html body .b-status-line .section.created_at time::before,
+html body .b-status-line .section.changed_at time::before,
+html body .b-status-line .section.main .comments::before,
+html body .b-status-line .section.main .collection-size::before,
+html body .b-status-line .section.main .is-pinned::before,
+html body .b-subposter-action.fav-add::before,
+html body .b-subposter-action.fav-remove:hover::before,
+html body .b-subposter-action.fav-remove::before,
+html body .b-subposter-action.fav-add:hover::before,
+html body .b-subposter-action.edit::before,
+html body .b-subposter-action.new_critique::before,
+html body .b-subposter-action.new_comment::before,
+html body .b-subposter-action.edit-alt::before,
+html body .b-subposter-action.upload::before,
+html body .b-subposter-action.invite::before,
+html body .b-user_history-line .destroy::before,
+html body .b-user_rate .rate-show .rate-number .item-add::before,
+html body .b-user_rate-extended .rate-edit .remove::before,
+html body .p-contests .match-day .match-link .created::before,
+html body .p-contests .match-day .match-link .winner::before,
+html body .p-contests .match-day .match-link .loser::before,
+html body .p-dashboards-show .v2 .headline .buttons .options::before,
+html body .p-profiles-show .about .item-edit::before,
+html body .p-profiles .profile-head .c-brief header h1.aliases::before,
+html body .b-stats_bar .compatibility a[href*="/similar/"]::before,
+html body .b-stats_bar .compatibility .text:first-child::before,
+html body .b-stats_bar .compatibility .text:first-child.zero::before,
+html body .p-profiles-favorites .item-back::before,
+html body .p-user_rates-index .list-lines tr.edit-form .remove::before,
+html body .p-user_rates-index .list-posters .user_rate .edit-user_rate::before,
+html body .l-top_menu-v2 .icon-top::before,
+html body .l-top_menu-v2 .icon-tierlists::before,
+html body .l-top_menu-v2 .icon-recommendations::before,
+html body .l-top_menu-v2 .icon-characters::before{
+ content:""!important;display:inline-block;width:1em;height:1em;vertical-align:middle;
+ background:currentColor!important;mask:var(--k-icon) center/contain no-repeat!important;
+ -webkit-mask:var(--k-icon) center/contain no-repeat!important
+}
+html body .l-top_menu-v2 .submenu>a::before{width:20px;height:20px;font-size:20px}
+html body .b-subposter-action.fav-remove::before{color:#f56309}
 }
