@@ -1,4 +1,4 @@
-/*! k-theme 2.0.2 | Shikimori
+/*! k-theme 2.0.3 | Shikimori
  * Includes shiki-theme by grin3671
  * https://github.com/grin3671/shiki-theme
 MIT License
@@ -30,7 +30,7 @@ SOFTWARE.
  --k-orange-600:#eb5806; --k-orange-700:#b94300; --k-orange-800:#963500;
  --k-action:var(--k-orange-500); --k-hover:#ff7925; --k-pressed:var(--k-orange-600);
  --k-heading:var(--k-orange-700); --k-ink:#22252a; --k-muted:#595e66;
- --k-on-action:#fff; --k-button:var(--k-orange-700); --k-button-hover:var(--k-orange-800); --k-button-down:#7c2d12; --k-field:8px; --k-field-edge:#dcdfe3; --k-error:#b42318; --k-disabled:#737880; --k-soft:#f4f5f6; --k-edge:#e4e6e9; --k-paper:#fff;
+ --k-on-action:#fff; --k-button:#d04400; --k-button-hover:#c64100; --k-button-down:#b33900; --k-field:8px; --k-field-edge:#dcdfe3; --k-error:#b42318; --k-disabled:#737880; --k-soft:#f4f5f6; --k-edge:#e4e6e9; --k-paper:#fff;
  --k-1:4px; --k-2:8px; --k-3:12px; --k-4:16px; --k-5:20px; --k-6:24px;
  --k-sm:6px; --k-md:10px; --k-lg:12px; --k-icon-sm:16px; --k-icon-md:20px; --k-icon-lg:24px;
  --k-row:36px; --k-touch:44px; --k-ring:2px solid var(--k-orange-600);
@@ -176,7 +176,7 @@ html.turbolinks-progress-bar:before,.turbolinks.turbolinks-progress-bar::before{
 [data-locale=en]{--text-editor-button-help: "Help";--text-editor-label-link: "Page URL";--text-editor-label-anime: "Anime";--text-editor-label-manga: "Manga";--text-editor-label-ranobe: "Light Novel";--text-editor-label-character: "Character";--text-editor-label-person: "Person";--text-editor-label-image: "Image";--text-editor-label-quote: "Username";--text-editor-preview-button: "Preview";--text-editor-unpreview-button: "Edit";--text-editor-unsaved-content: "The editor has unsaved draft. Restore it?";--text-change-button: "Change";--text-contest-winners: "Winner of contests";--text-dashboards-forum-button: "Forum";--text-dialogs-action-check: "Unread messages from oldest one";--text-filters-add: "Exclude";--text-filters-minus: "Include";--text-filters-mylist: "My List";--text-messages-action-delete: "Remove all messages";--text-messages-action-done: "Mark all messages as read";--text-profile-additionals-label: "Activity:";--text-profile-lifetime-label: "Time spent";--text-profile-similarity-full: "Full compatibility";--text-profile-similarity-high: "High compatibility";--text-profile-similarity-middle: "Medium compatibility";--text-profile-similarity-search: "Find similar users";--text-profile-similarity-weak: "Low compatibility";--text-profile-similarity-zero: "No compatibility";--text-review-on-subject: " review on ";--text-review-to-review: "To review";--text-sidebar-toggle-label: "sidebar";--text-to-top: "Back to top"}
 :root{--font-icons-family: "Material Icons";--font-icons-size-m: 24px;--font-icons-size-s: 18px}
 @font-face{font-family:"Material Icons";font-style:normal;font-weight:400;src:url(https://fonts.gstatic.com/s/materialicons/v118/flUhRq6tzZclQEJ-Vdg-IuiaDsNZ.ttf) format("truetype"),url(https://fonts.gstatic.com/s/materialicons/v118/flUhRq6tzZclQEJ-Vdg-IuiaDsNc.woff2) format("woff2")}
-.p-user_rates-index .l-content>.mylist a::before,.p-profiles-favorites .cc-favourites.sortable .b-catalog_entry::before,.p-profiles .profile-head .c-brief header h1.aliases::before,.b-contest_match .prev-match::before,.b-contest_match .next-match::before,.p-animes-show .c-info-right .watch-online .b-link_button::before,.p-mangas-show .c-info-right .watch-online .b-link_button::before,.p-ranobe-show .c-info-right .watch-online .b-link_button::before,[data-icon]::before,.b-video .marker::before,.b-video .video-link::before,.b-user_history-line .destroy::before,.b-to-top .arrow::before,.b-status-line .section.created_at time::before,.b-status-line .section.changed_at time::before,.b-status-line .section.main .comments::before,.b-status-line .section.main .collection-size::before,.b-status-line .section.main .is-pinned::before,.b-shiki_editor footer .about-bb_codes::before,.b-reviews_navigation .navigation-container .label::before,.b-review_opinion_marker span::before,.b-review-topic.is-review_review_author_details>.inner .review-details .opinion::before,.b-review-topic.is-review_review_author_details>.inner .review-details .name-url .to-review::before,.b-rate .stars::before,.b-quote-v2::before,.b-quote .quoteable::before,.b-news_wall-topic .status-line .comments::before,.b-news_wall-topic .status-line .is-pinned::before,.b-news_line-topic .status-line .comments::before,.b-input[class] .ti-tag .ti-icon-close::before,.b-image .marker::before,.b-height_shortener .expand span::before,.b-footer_vote .vote-group .vote::before,.b-footer_vote .star::before,body[data-locale] .b-feedback>.marker-positioner>.marker-text::before,.b-dialog .b-message .inner header::before,.b-comments .comments-collapser::before,.b-collection_search .field .clear::before,.b-collection-filters .b-block_list li .b-question::before,.b-collection-filters .b-block_list li::before,.collection_score .collection_score_marker::before,.b-catalog_entry.planned .image-decor::before,.b-catalog_entry.watching .image-decor::before,.b-catalog_entry.completed .image-decor::before,.b-catalog_entry.rewatching .image-decor::before,.b-catalog_entry.on_hold .image-decor::before,.b-catalog_entry.dropped .image-decor::before,.b-add_to_list .plus::before,.b-add_to_list .edit::before,.b-add_to_list.planned .edit::before,.b-add_to_list.on_hold .edit::before,.b-add_to_list.watching .edit::before,.b-add_to_list.rewatching .edit::before,.b-add_to_list.completed .edit::before,.b-add_to_list.dropped .edit::before,.b-add_to_list .trigger-arrow::before,.b-add_to_list.expanded .trigger-arrow::before,.b-achievements_notifier .achievement .content .name .icon::before,.b-achievement .gained::before,.b-ban .spoiler.collapse span::before,.b-log_entry .spoiler.collapse span::before,.b-user_rate_log .spoiler.collapse span::before,.tooltip-inner .close::before,#toast-container>.toast-error::before,.l-page .menu-toggler .toggler::before,.l-top_menu-v2 .global-search .search-marker::before,.l-top_menu-v2 .global-search .clear::before,.l-top_menu-v2 .submenu>a::before,.l-top_menu-v2 .menu-dropdown>span::before,.l-top_menu-v2 .menu-icon::before,.l-top_menu-v2 .icon-other::before,.l-top_menu-v2 .logo-container::before,.p-user_rates-index .list-posters .user_rate .edit-user_rate::before,.p-user_rates-index .list-lines tr.edit-form .remove::before,.p-profiles-favorites .item-back::before,.p-messages .mass-actions .action a::before,.b-stats_bar .compatibility .text:first-child::before,.b-stats_bar .compatibility a[href*="/similar/"]::before,.p-profiles-show .about .item-edit::before,.p-dialogs .misc-links>a::before,.p-dashboards-show .v2 .headline .buttons .options::before,.p-animes_collection-index .pagination .link::before,.p-recommendations-index .pagination .link::before,.b-user_rate-extended .rate-edit .remove::before,.b-user_rate .rate-show .rate-number .item-add::before,.b-subposter-action::before,.b-list_switchers .switcher::before,.b-image .delete::before,.b-image .confirm::before,.b-image .cancel::before,.b-image .mobile-edit::before,.b-collection_item .delete::before,.b-collection_item .drag-handle::before,.b-collection-filters .mylist-block .item-sign::before,.profile-actions>a::before,.subheadline-buttons .item-edit::before,header.head h1 a.back::before,header.head h2 a.back::before,.buttons .editor-controls .b-tooltipped::before,.item-mobile::before,.p-contests .match-day .match-link .voted::before,.p-contests .match-day .match-link .winner::before,.p-contests .match-day .match-link .loser::before,.p-contests .match-day .match-link .created::before,.p-contests .match-day .match-link .started::before,.p-contests .match-day .match-link .finished::before,.b-forums .forum input+.link::before,.b-db_entry-variant-list_item>.info .b-user_rate .b-add_to_list .plus::before,.b-db_entry-variant-list_item>.info .b-user_rate .b-add_to_list .edit::before,.b-db_entry-variant-list_item>.info .b-user_rate .b-add_to_list .trigger-arrow::before,.headline>a::before,.midheadline>a::before,.subheadline>a::before,.buttons .item-ignore.selected::before,.buttons .item-ignore::before,.buttons .item-ban::before,.buttons .item-abuse::before,.buttons .item-spoiler::before,.buttons .item-summary::before,.buttons .item-offtopic::before,.buttons .item-subscribe::before,.buttons .item-cancel::before,.buttons .item-request-reject::before,.buttons .item-delete-cancel::before,.buttons .item-moderation-cancel::before,.buttons .item-apply::before,.buttons .item-request-confirm::before,.buttons .item-delete::before,.buttons .item-delete-confirm::before,.buttons .item-edit::before,.buttons .item-reply::before,.buttons .item-quote::before,.buttons .item-unpreview::before,.buttons .item-preview::before,.buttons .item-moderation::before,.buttons .item-save::before{display:block;flex-shrink:0;width:1em !important;font-family:var(--font-icons-family) !important;font-size:var(--font-icons-size-m) !important;font-style:normal;font-weight:400 !important;line-height:1 !important;letter-spacing:normal;text-transform:none;word-wrap:normal;white-space:nowrap;direction:ltr;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;-moz-osx-font-smoothing:grayscale;font-feature-settings:"liga";overflow:hidden}
+.p-user_rates-index .l-content>.mylist a::before,.p-profiles-favorites .cc-favourites.sortable .b-catalog_entry::before,.p-profiles .profile-head .c-brief header h1.aliases::before,.b-contest_match .prev-match::before,.b-contest_match .next-match::before,.p-animes-show .c-info-right .watch-online .b-link_button::before,.p-mangas-show .c-info-right .watch-online .b-link_button::before,.p-ranobe-show .c-info-right .watch-online .b-link_button::before,[data-icon]::before,.b-video .marker::before,.b-video .video-link::before,.b-user_history-line .destroy::before,.b-to-top .arrow::before,.b-status-line .section.created_at time::before,.b-status-line .section.changed_at time::before,.b-status-line .section.main .comments::before,.b-status-line .section.main .collection-size::before,.b-status-line .section.main .is-pinned::before,.b-shiki_editor footer .about-bb_codes::before,.b-reviews_navigation .navigation-container .label::before,.b-review_opinion_marker span::before,.b-review-topic.is-review_review_author_details>.inner .review-details .opinion::before,.b-review-topic.is-review_review_author_details>.inner .review-details .name-url .to-review::before,.b-rate .stars::before,.b-quote-v2::before,.b-quote .quoteable::before,.b-news_wall-topic .status-line .comments::before,.b-news_wall-topic .status-line .is-pinned::before,.b-news_line-topic .status-line .comments::before,.b-input[class] .ti-tag .ti-icon-close::before,.b-image .marker::before,.b-height_shortener .expand span::before,.b-footer_vote .vote-group .vote::before,.b-footer_vote .star::before,body[data-locale] .b-feedback>.marker-positioner>.marker-text::before,.b-dialog .b-message .inner header::before,.b-collection_search .field .clear::before,.b-collection-filters .b-block_list li .b-question::before,.b-collection-filters .b-block_list li::before,.collection_score .collection_score_marker::before,.b-catalog_entry.planned .image-decor::before,.b-catalog_entry.watching .image-decor::before,.b-catalog_entry.completed .image-decor::before,.b-catalog_entry.rewatching .image-decor::before,.b-catalog_entry.on_hold .image-decor::before,.b-catalog_entry.dropped .image-decor::before,.b-add_to_list .plus::before,.b-add_to_list .edit::before,.b-add_to_list.planned .edit::before,.b-add_to_list.on_hold .edit::before,.b-add_to_list.watching .edit::before,.b-add_to_list.rewatching .edit::before,.b-add_to_list.completed .edit::before,.b-add_to_list.dropped .edit::before,.b-add_to_list .trigger-arrow::before,.b-add_to_list.expanded .trigger-arrow::before,.b-achievements_notifier .achievement .content .name .icon::before,.b-achievement .gained::before,.b-ban .spoiler.collapse span::before,.b-log_entry .spoiler.collapse span::before,.b-user_rate_log .spoiler.collapse span::before,.tooltip-inner .close::before,#toast-container>.toast-error::before,.l-page .menu-toggler .toggler::before,.l-top_menu-v2 .global-search .search-marker::before,.l-top_menu-v2 .global-search .clear::before,.l-top_menu-v2 .submenu>a::before,.l-top_menu-v2 .menu-dropdown>span::before,.l-top_menu-v2 .menu-icon::before,.l-top_menu-v2 .icon-other::before,.l-top_menu-v2 .logo-container::before,.p-user_rates-index .list-posters .user_rate .edit-user_rate::before,.p-user_rates-index .list-lines tr.edit-form .remove::before,.p-profiles-favorites .item-back::before,.p-messages .mass-actions .action a::before,.b-stats_bar .compatibility .text:first-child::before,.b-stats_bar .compatibility a[href*="/similar/"]::before,.p-profiles-show .about .item-edit::before,.p-dialogs .misc-links>a::before,.p-dashboards-show .v2 .headline .buttons .options::before,.p-animes_collection-index .pagination .link::before,.p-recommendations-index .pagination .link::before,.b-user_rate-extended .rate-edit .remove::before,.b-user_rate .rate-show .rate-number .item-add::before,.b-subposter-action::before,.b-list_switchers .switcher::before,.b-image .delete::before,.b-image .confirm::before,.b-image .cancel::before,.b-image .mobile-edit::before,.b-collection_item .delete::before,.b-collection_item .drag-handle::before,.b-collection-filters .mylist-block .item-sign::before,.profile-actions>a::before,.subheadline-buttons .item-edit::before,header.head h1 a.back::before,header.head h2 a.back::before,.buttons .editor-controls .b-tooltipped::before,.item-mobile::before,.p-contests .match-day .match-link .voted::before,.p-contests .match-day .match-link .winner::before,.p-contests .match-day .match-link .loser::before,.p-contests .match-day .match-link .created::before,.p-contests .match-day .match-link .started::before,.p-contests .match-day .match-link .finished::before,.b-forums .forum input+.link::before,.b-db_entry-variant-list_item>.info .b-user_rate .b-add_to_list .plus::before,.b-db_entry-variant-list_item>.info .b-user_rate .b-add_to_list .edit::before,.b-db_entry-variant-list_item>.info .b-user_rate .b-add_to_list .trigger-arrow::before,.headline>a::before,.midheadline>a::before,.subheadline>a::before,.buttons .item-ignore.selected::before,.buttons .item-ignore::before,.buttons .item-ban::before,.buttons .item-abuse::before,.buttons .item-spoiler::before,.buttons .item-summary::before,.buttons .item-offtopic::before,.buttons .item-subscribe::before,.buttons .item-cancel::before,.buttons .item-request-reject::before,.buttons .item-delete-cancel::before,.buttons .item-moderation-cancel::before,.buttons .item-apply::before,.buttons .item-request-confirm::before,.buttons .item-delete::before,.buttons .item-delete-confirm::before,.buttons .item-edit::before,.buttons .item-reply::before,.buttons .item-quote::before,.buttons .item-unpreview::before,.buttons .item-preview::before,.buttons .item-moderation::before,.buttons .item-save::before{display:block;flex-shrink:0;width:1em !important;font-family:var(--font-icons-family) !important;font-size:var(--font-icons-size-m) !important;font-style:normal;font-weight:400 !important;line-height:1 !important;letter-spacing:normal;text-transform:none;word-wrap:normal;white-space:nowrap;direction:ltr;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;-moz-osx-font-smoothing:grayscale;font-feature-settings:"liga";overflow:hidden}
 .p-contests .match-day .match-link .voted::before,.p-contests .match-day .match-link .winner::before,.p-contests .match-day .match-link .loser::before,.p-contests .match-day .match-link .created::before,.p-contests .match-day .match-link .started::before,.p-contests .match-day .match-link .finished::before,.b-forums .forum input+.link::before,.b-db_entry-variant-list_item>.info .b-user_rate .b-add_to_list .plus::before,.b-db_entry-variant-list_item>.info .b-user_rate .b-add_to_list .edit::before,.b-db_entry-variant-list_item>.info .b-user_rate .b-add_to_list .trigger-arrow::before,.headline>a::before,.midheadline>a::before,.subheadline>a::before,.buttons .item-ignore.selected::before,.buttons .item-ignore::before,.buttons .item-ban::before,.buttons .item-abuse::before,.buttons .item-spoiler::before,.buttons .item-summary::before,.buttons .item-offtopic::before,.buttons .item-subscribe::before,.buttons .item-cancel::before,.buttons .item-request-reject::before,.buttons .item-delete-cancel::before,.buttons .item-moderation-cancel::before,.buttons .item-apply::before,.buttons .item-request-confirm::before,.buttons .item-delete::before,.buttons .item-delete-confirm::before,.buttons .item-edit::before,.buttons .item-reply::before,.buttons .item-quote::before,.buttons .item-unpreview::before,.buttons .item-preview::before,.buttons .item-moderation::before,.buttons .item-save::before{font-size:var(--font-icons-size-s) !important}
 .p-dashboards-show .b-forums>.b-link_button.maxi::after,.b-link_button,.p-profiles-edit .account .change-password a,.b-contests-menu .results,.b-shiki_editor .links .b-button.ok,.b-shiki_editor .images .b-button.ok,.b-shiki_editor .quotes .b-button.ok,.b-shiki_editor .upload .b-button.ok,.b-poll .poll-actions .vote,.b-link_button.dark,.b-form input[type=submit],.p-user_rates .mylist-block+.block+.block+.block>.b-list>li>a,.b-collection-filters>.block:nth-child(3)>.b-list>li>a,.p-profiles-show .b-stats_bar.manga a.title,.p-profiles-show .b-stats_bar.anime a.title,.b-contest_match .vs .actions .action span,.b-topic-preview>.editor-container .hide,.b-shiki_editor footer .cancel,.b-shiki_editor footer .unpreview:not(.link),.b-poll .poll-actions .abstain,.b-form .cancel,a.b-button+.b-js-link,a.b-button+.cancel,.b-button,.headline>a,.midheadline>a,.subheadline>a{display:inline-block;vertical-align:top;min-width:92px;padding:.375rem 1rem;margin:.375rem .5rem .375rem 0;background:rgba(0,0,0,0);border:0;border-radius:var(--border-rounded);font-size:.875rem;font-weight:bold;line-height:1.5rem;text-align:center;text-decoration:none;text-transform:uppercase;transition:.3s;transition:.16s cubic-bezier(0.4, 0, 0.6, 1);user-select:none}
 .p-dashboards-show .b-forums>.b-link_button.maxi:focus::after,.b-link_button:focus,.p-profiles-edit .account .change-password a:focus,.b-contests-menu .results:focus,.b-shiki_editor .links .b-button.ok:focus,.b-shiki_editor .images .b-button.ok:focus,.b-shiki_editor .quotes .b-button.ok:focus,.b-shiki_editor .upload .b-button.ok:focus,.b-poll .poll-actions .vote:focus,.b-form input[type=submit]:focus,.p-user_rates .mylist-block+.block+.block+.block>.b-list>li>a:focus,.b-collection-filters>.block:nth-child(3)>.b-list>li>a:focus,.p-profiles-show .b-stats_bar.manga a.title:focus,.p-profiles-show .b-stats_bar.anime a.title:focus,.b-contest_match .vs .actions .action span:focus,.b-topic-preview>.editor-container .hide:focus,.b-shiki_editor footer .cancel:focus,.b-shiki_editor footer .unpreview:focus:not(.link),.b-poll .poll-actions .abstain:focus,.b-form .cancel:focus,a.b-button+.b-js-link:focus,a.b-button+.cancel:focus,.b-button:focus,.headline>a:focus,.midheadline>a:focus,.subheadline>a:focus{outline:none}
@@ -250,8 +250,8 @@ body[data-locale] .off.b-new_marker,body[data-locale] .off.b-spoiler_marker,body
 .b-forum .faye-loader:hover,.b-comments .messages-postloader:hover,.b-comments .faye-loader:hover,.b-comments .comments-loader:hover,.b-comments .comments-hider:hover,.b-comments .comments-expander:hover,.collapsed+.spoiler .hide-expanded:hover,.collapsed:hover{background-color:var(--color-surface-hover);border:0;border-color:var(--color-border);color:inherit}
 .b-forum .faye-loader:active,.b-comments .messages-postloader:active,.b-comments .faye-loader:active,.b-comments .comments-loader:active,.b-comments .comments-hider:active,.b-comments .comments-expander:active,.collapsed+.spoiler .hide-expanded:active,.collapsed:active{background-color:var(--color-surface-active);border:0;border-color:var(--color-border);color:inherit}
 .l-top_menu-v2{--menu-height: 56px;--badge-size: 22px;height:var(--menu-height);background-color:var(--color-menu-background);border:0;box-shadow:0 2px 8px 2px rgba(0,0,0,.24);color:var(--color-menu-text-primary)}
-@media(max-width: 767px){.l-top_menu-v2 .menu-logo{flex-direction:row;overflow:hidden}
-.l-top_menu-v2 .menu-logo .menu-dropdown{order:-1;margin-right:.5em}
+@media(max-width: 767px){.l-top_menu-v2 .menu-logo{flex-direction:row;overflow:visible}
+
 }
 @media(min-width: 768px){.l-top_menu-v2 .menu-dropdown.main,.l-top_menu-v2 .logo-container{margin-right:1em}
 }
@@ -287,8 +287,7 @@ body[data-locale] .off.b-new_marker,body[data-locale] .off.b-spoiler_marker,body
 .l-top_menu-v2 .menu-dropdown.active>span{background-color:var(--color-menu-background-active)}
 @media(min-width: 768px){.l-top_menu-v2 .menu-dropdown.main{margin-right:0}
 }
-.l-top_menu-v2 .menu-dropdown.main>span:not(.mobile){padding-left:1em}
-.l-top_menu-v2 .menu-dropdown.main>span:not(.mobile) span{margin-left:1em}
+
 .l-top_menu-v2 .menu-dropdown.profile>span img{height:32px;margin-right:-6px;border-radius:var(--border-round, 50%)}
 @media(max-width: 767px){.l-top_menu-v2 .menu-dropdown.profile>span{padding:0 var(--k-2)}
 .l-top_menu-v2 .menu-dropdown.profile>span img{width:40px;height:40px;margin:0}
@@ -872,11 +871,13 @@ pre[data-dynamic=code_highlight]{margin:.5rem 0}
 .tooltip .b-comment::after{opacity:0}
 .tooltip .b-comment>.inner{padding:0 !important}
 .b-comments{line-height:inherit}
-.b-comments .comments-collapser{width:2.5rem;padding:.5rem;margin:0;border:0;color:var(--color-link);font-size:0;line-height:0}
+body .l-page .b-comments .comments-collapser{position:static;top:auto;right:auto;float:right;box-sizing:border-box;width:var(--k-row);height:var(--k-row);padding:var(--k-2);margin:0;border:1px solid var(--k-edge);border-radius:var(--k-field);color:var(--k-button);font-size:0;line-height:0;cursor:pointer}
 .b-comments .comments-collapser:hover{color:var(--color-link-hover)}
 .b-comments .comments-collapser:active{color:var(--color-link-active)}
-.b-comments .comments-collapser::before{content:"expand_less";display:block}
-.b-comments .comments-loaded::before{content:"";display:block;position:absolute;bottom:0;right:0;left:3.5rem;height:1px;background-color:var(--color-border)}
+body .l-page .b-comments .comments-collapser::before{content:'';display:block;box-sizing:content-box;width:8px;height:8px;margin:6px auto 0;min-width:0;line-height:0;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(-45deg)}
+body .l-page .b-comments .comments-collapser:not(.hidden,[hidden])+.comments-loader{width:calc(100% - var(--k-touch))}
+body .l-page .b-comments .comments-loaded{clear:both}
+
 .b-comments .messages-postloader{margin-bottom:.5rem}
 .b-comments-notifier{top:0 !important;width:2rem;height:2rem;margin-top:4rem;background:var(--color-info);border-radius:2px;line-height:2rem}
 @media(min-width: 481px){.p-critiques-show .b-critique-topic .critique-stars{margin-right:var(--k-6)}
@@ -1064,12 +1065,12 @@ body[data-locale] .b-feedback>.marker-positioner:active>.marker-text{background-
 .solid .b-image{margin-bottom:0}
 .solid .b-image img{border-radius:0}
 .b-spoiler_block>span .b-image{margin-bottom:0}
-.b-shiki_editor .body .editor textarea,.b-input select,.b-input input,.b-input textarea{padding:var(--k-2) var(--k-4);background:rgba(0,0,0,0);border:0;border-radius:var(--border-rounded);box-shadow:0 0 0 1px var(--color-border) inset;color:var(--color-text-primary);font-family:inherit;font-size:inherit;line-height:1.5;transition:box-shadow .24s cubic-bezier(0.4, 0, 0.6, 1)}
-.b-shiki_editor .body .editor textarea:hover,.b-input select:hover,.b-input input:hover,.b-input textarea:hover{box-shadow:0 0 0 2px var(--color-border) inset}
-.b-shiki_editor .body .editor textarea:invalid,.b-input select:invalid,.b-input input:invalid,.b-input textarea:invalid{box-shadow:0 0 0 2px var(--color-danger) inset}
-.b-shiki_editor .body .editor textarea:focus,.b-input select:focus,.b-input input:focus,.b-input textarea:focus{box-shadow:0 0 0 2px var(--color-primary) inset;outline:none}
-.b-shiki_editor .body .editor textarea:focus-visible,.b-input select:focus-visible,.b-input input:focus-visible,.b-input textarea:focus-visible{box-shadow:0 0 0 2px var(--color-primary) inset;outline:none}
-.b-shiki_editor .body .editor textarea:disabled,.b-input select:disabled,.b-input input:disabled,.b-input textarea:disabled{opacity:.5;box-shadow:0 0 0 1px var(--color-border) inset}
+.b-shiki_editor .body .editor textarea{padding:var(--k-2) var(--k-4);background:rgba(0,0,0,0);border:0;border-radius:var(--border-rounded);box-shadow:0 0 0 1px var(--color-border) inset;color:var(--color-text-primary);font-family:inherit;font-size:inherit;line-height:1.5;transition:box-shadow .24s cubic-bezier(0.4, 0, 0.6, 1)}
+.b-shiki_editor .body .editor textarea:hover{box-shadow:0 0 0 2px var(--color-border) inset}
+.b-shiki_editor .body .editor textarea:invalid{box-shadow:0 0 0 2px var(--color-danger) inset}
+.b-shiki_editor .body .editor textarea:focus{box-shadow:0 0 0 2px var(--color-primary) inset;outline:none}
+.b-shiki_editor .body .editor textarea:focus-visible{box-shadow:0 0 0 2px var(--color-primary) inset;outline:none}
+.b-shiki_editor .body .editor textarea:disabled{opacity:.5;box-shadow:0 0 0 1px var(--color-border) inset}
 .b-input{margin-bottom:.5rem}
 .b-input:last-child{margin-bottom:0}
 .b-input input::-webkit-input-placeholder,.b-input textarea::-webkit-input-placeholder{padding:0;color:var(--color-text-disabled);line-height:inherit}
@@ -1079,7 +1080,7 @@ body[data-locale] .b-feedback>.marker-positioner:active>.marker-text{background-
 .b-input input[type=file]::file-selector-button{height:40px;padding:0 var(--k-3);margin:0 var(--k-2) 0 0;background:var(--color-border);border:0;border-radius:var(--border-rounded) 0 0 var(--border-rounded);font-family:inherit;font-size:14px;font-weight:bold;color:var(--color-text-hint);line-height:1;transition:.24s cubic-bezier(0.4, 0, 0.6, 1)}
 .b-input input[type=file]:focus::file-selector-button{background:var(--k-button);color:var(--color-text-on-primary)}
 .b-input input[disabled]{background:rgba(0,0,0,0)}
-.b-input select{--icon-dropdown: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAACVBMVEUAAACBgYGAgIC44mYqAAAAAnRSTlMAf7YpoZUAAAA3SURBVHja7dG3AcAwDANBvPcf2gOo+kYRVzMzVXUzvgEyA9kDORVyD+TmyFshr4v8B1Eg61XVD7j/AMm292cVAAAAAElFTkSuQmCC);appearance:none;min-width:88px;height:40px;padding-right:40px;background:var(--icon-dropdown) center right 8px/24px no-repeat}
+
 .b-input select optgroup,.b-input select option{background:var(--color-background);color:var(--color-text-primary)}
 .b-input label{line-height:1.5}
 .b-input .hint{color:var(--color-text-disabled);font-size:14px;line-height:20px}
@@ -2423,9 +2424,6 @@ body[data-locale] .b-offtopic_marker.active.off,body[data-locale] .b-offtopic_ma
 .p-users .b-user.detailed .history .line a .event:hover{color:var(--color-link-hover)}
 .p-users .b-user.detailed .history .line a .event:active{color:var(--color-link-active)}
 
-
-
-
 .b-comment>.inner header>a>img,.b-dialog>.inner header>a>img,.b-message>.inner header>a>img,.p-user_rates-index .l-menu .avatar img,.avatar>img{border-radius:var(--border-round)}
 
 /* k-theme | profile and site */
@@ -2480,7 +2478,7 @@ body .b-stats_bar a.title:focus-visible {outline: 2px solid var(--color-primary)
 #profiles_show .profile-head .c-history .entry img {border-radius: var(--k-sm) !important; }
 body .b-achievement .c-image img, body .b-achievement .c-image .image,
 body .b-achievement .c-image .border, body .b-achievement .c-image .inner {border-radius: 8px !important;}
-body .l-top_menu-v2 {background-color:var(--k-paper);backdrop-filter:blur(12px);box-shadow:0 1px 0 #25252510,0 3px 14px #352a1907;}
+body .l-top_menu-v2 {background-color:var(--k-paper);box-shadow:0 1px 0 #25252510,0 3px 14px #352a1907;}
 body .l-top_menu-v2 :is(.submenu,.search-results) {border-radius:var(--k-lg);box-shadow:0 8px 26px #38281918;}
 body .l-top_menu-v2 .global-search {border-radius:16px !important}
 body :is(.headline,.midheadline,.subheadline),
@@ -2498,8 +2496,6 @@ body .b-rate .stars.score {color:var(--k-action)}
 body .b-rate .score-value,body .bar .value {font-variant-numeric:tabular-nums}
 body .bar.horizontal .line {margin-bottom:3px}
 body .bar.horizontal .line .bar-container .bar {border-radius:5px !important}
-
-
 
 body .bar.horizontal .line .bar-container>.value {color:var(--k-ink)}
 body .bar.vertical .line>.bar-container>.bar {border-radius:var(--k-sm) var(--k-sm) 2px 2px !important}
@@ -3216,7 +3212,7 @@ html body .l-page .b-db_entry .c-about .cc .c-info-right>.block:has(+.b-top_rank
 }
 html body .l-page .b-db_entry .c-about .cc .c-info-right>.block+.b-top_rank{border:1px solid var(--iv-edge)!important;border-top:0!important;border-radius:0 0 var(--k-lg) var(--k-lg)!important;background:var(--k-paper);box-shadow:none!important;margin-top:0!important;padding:0 var(--k-3) 10px!important
 }
-body .l-top_menu-v2 .menu-dropdown>.submenu{width:min(262px,calc(100vw - 16px))!important;max-width:100vw!important;height:auto;max-height:calc(100vh - 64px)!important;max-height:calc(100dvh - 64px)!important;overflow:auto;scrollbar-width:thin;overscroll-behavior:contain;padding:5px 0;box-sizing:border-box
+body .l-top_menu-v2 .menu-dropdown:not(.main)>.submenu{width:min(262px,calc(100vw - 16px))!important;max-width:100vw!important;height:auto;max-height:calc(100vh - 64px)!important;max-height:calc(100dvh - 64px)!important;overflow:auto;scrollbar-width:thin;overscroll-behavior:contain;padding:5px 0;box-sizing:border-box
 }
 body .l-top_menu-v2 .menu-dropdown>.submenu::after{display:none}
 body .l-top_menu-v2 .menu-dropdown>.submenu>a{display:flex;align-items:center;gap:var(--k-3);padding:var(--k-2) var(--k-4)!important;margin:0!important;text-indent:0!important;box-sizing:border-box;height:auto!important;min-height:var(--k-row);font-size:14px;line-height:20px;white-space:normal
@@ -3224,12 +3220,41 @@ body .l-top_menu-v2 .menu-dropdown>.submenu>a{display:flex;align-items:center;ga
 body .l-top_menu-v2 .menu-dropdown>.submenu>a::before{position:static!important;flex:0 0 20px;margin:0!important;padding:0!important;transform:none!important
 }
 body .l-top_menu-v2 .menu-dropdown>.submenu>.legend{padding:var(--k-2) var(--k-4) var(--k-1);margin:0;line-height:18px;font-size:11px}
-body .l-top_menu-v2 .submenu>a:hover{background:var(--k-orange-50);color:var(--k-heading)}
+/* Main navigation: preserve both native triggers and submenu links. */
+body .l-top_menu-v2 .menu-logo{display:flex;align-items:center;gap:var(--k-2);overflow:visible}
+body .l-top_menu-v2 .menu-logo>.menu-dropdown.main{order:-1;flex:none;margin:0;width:var(--k-touch);position:static;overflow:visible}
+body .l-top_menu-v2 .menu-dropdown.main>.submenu-triangle{display:none!important}
+body .l-top_menu-v2 .menu-dropdown.main>.trigger.mobile{display:grid!important;place-items:center;box-sizing:border-box;width:var(--k-touch);height:var(--menu-height);padding:0!important;margin:0;cursor:pointer}
+html body .l-top_menu-v2 .menu-dropdown.main>.trigger.mobile::before{content:''!important;display:block;width:var(--k-icon-md)!important;height:var(--k-icon-md)!important;mask:none!important;background:linear-gradient(currentColor 0 0) center 3px/100% 2px no-repeat,linear-gradient(currentColor 0 0) center/100% 2px no-repeat,linear-gradient(currentColor 0 0) center 15px/100% 2px no-repeat!important;margin:0!important;padding:0!important}
+body .l-top_menu-v2 .menu-dropdown.main>.trigger::after{content:none}
+body .l-top_menu-v2 .menu-dropdown.main.active>.trigger{color:var(--k-button);background:var(--k-orange-50)}
+body .l-top_menu-v2 .menu-dropdown.main>.submenu{position:fixed;inset:var(--menu-height) auto 0 0;z-index:102;box-sizing:border-box;width:min(19rem,calc(100vw - var(--k-touch)));height:calc(100vh - var(--menu-height));height:calc(100dvh - var(--menu-height));max-height:none;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;margin:0;padding:var(--k-2) var(--k-2) max(var(--k-4),env(safe-area-inset-bottom));border-radius:0 var(--k-lg) var(--k-lg) 0;background:var(--k-paper);box-shadow:4px 8px 24px #15181b1a;visibility:hidden;transform:translateX(-105%);opacity:0;pointer-events:none;transition:transform .18s ease,opacity .18s ease,visibility 0s .18s}
+body .l-top_menu-v2 .menu-dropdown.main.active>.submenu{transform:none;visibility:visible;opacity:1;pointer-events:auto;transition-delay:0s}
+body .l-top_menu-v2:has(.menu-dropdown.main.active)::after{content:'';display:block;position:fixed;inset:var(--menu-height) 0 0;z-index:101;background:#12182140;touch-action:none;cursor:pointer}
+body .l-top_menu-v2 .menu-dropdown.main>.submenu>a{border-radius:var(--k-field);transition:color .12s,background-color .12s}
+body .l-top_menu-v2 .menu-dropdown.main>.submenu>.legend{color:var(--k-muted);font-weight:600;letter-spacing:.04em}
+body .l-top_menu-v2 .menu-dropdown.main>.submenu>a:is([aria-current=page],.selected),
+body .l-top_menu-v2 .menu-dropdown.main>.submenu-triangle.icon-top~.submenu>a.icon-top,
+body .l-top_menu-v2 .menu-dropdown.main>.submenu-triangle.icon-anime~.submenu>a.icon-anime,
+body .l-top_menu-v2 .menu-dropdown.main>.submenu-triangle.icon-manga~.submenu>a.icon-manga,
+body .l-top_menu-v2 .menu-dropdown.main>.submenu-triangle.icon-ranobe~.submenu>a.icon-ranobe,
+body .l-top_menu-v2 .menu-dropdown.main>.submenu-triangle.icon-forum~.submenu>a.icon-forum,
+body .l-top_menu-v2 .menu-dropdown.main>.submenu-triangle.icon-clubs~.submenu>a.icon-clubs,
+body .l-top_menu-v2 .menu-dropdown.main>.submenu-triangle.icon-collections~.submenu>a.icon-collections,
+body .l-top_menu-v2 .menu-dropdown.main>.submenu-triangle.icon-tierlists~.submenu>a.icon-tierlists,
+body .l-top_menu-v2 .menu-dropdown.main>.submenu-triangle.icon-critiques~.submenu>a.icon-critiques,
+body .l-top_menu-v2 .menu-dropdown.main>.submenu-triangle.icon-articles~.submenu>a.icon-articles,
+body .l-top_menu-v2 .menu-dropdown.main>.submenu-triangle.icon-users~.submenu>a.icon-users,
+body .l-top_menu-v2 .menu-dropdown.main>.submenu-triangle.icon-recommendations~.submenu>a.icon-recommendations,
+body .l-top_menu-v2 .menu-dropdown.main>.submenu-triangle.icon-contests~.submenu>a.icon-contests,
+body .l-top_menu-v2 .menu-dropdown.main>.submenu-triangle.icon-calendar~.submenu>a.icon-calendar{color:var(--k-button);background:var(--k-orange-100);box-shadow:inset 3px 0 var(--k-action)}
+@media(prefers-reduced-motion:reduce){body .l-top_menu-v2 .menu-dropdown.main>.submenu{transition:none}}
+html body .l-top_menu-v2 .menu-dropdown.main>.submenu>.icon-critiques::before{--k-icon:url("https://raw.githubusercontent.com/lucide-icons/lucide/0.468.0/icons/message-square.svg")}
 body .l-top_menu-v2 .global-search .field,body .l-top_menu-v2 .global-search .field input{border-radius:20px!important}
 body .l-top_menu-v2 .global-search .field .hotkey-marker{right:16px}
 @media(max-width:767px){
  body .l-top_menu-v2 .menu-dropdown>.submenu>a{min-height:var(--k-touch)}
- body .l-top_menu-v2 .menu-dropdown.main>.submenu{left:0;right:auto}
+
 }
 body.p-topics-index .l-page :is(.b-hot_topics-v2,.l-menu>.clubs,.l-menu>.sticky-topics,.l-menu>.b-forums,.b-topic:not(.b-topic .b-topic)){box-sizing:border-box;background:var(--k-paper);border:1px solid var(--iv-edge);border-radius:var(--iv-radius);padding:var(--k-3)!important;margin-block:0 14px!important;box-shadow:none;min-width:0
 }
@@ -3238,16 +3263,25 @@ body.p-topics-index .l-menu>.block2>.subheadline{margin:0 0 var(--k-2)}
 body.p-topics-index .l-menu>.block2>:last-child{margin-bottom:0}
 body.p-topics-index .l-page .b-topic>.inner{padding:0!important}
 body.p-topics-index .l-page .b-topic::after,body .l-page .b-comment:not(:last-child)::after{content:none!important}
-body .l-page .b-comment>.inner:not(.is-editing){padding:0!important;min-height:48px}
+body .l-page .b-comment>.inner:not(.is-editing){padding:0!important;min-height:var(--k-reply)}
 body .l-page .b-comment>.inner>header{padding-block:0 2px;min-height:22px;margin:0}
 body .l-page .b-comment>.inner>header img{margin-block:0!important}
 body .l-page .b-comment>.inner>.body{margin-block:0;overflow-wrap:anywhere}
 body .l-page .b-comment>.inner>.body>.b-replies{margin:var(--k-1) 0 0}
 body .l-page .b-comment :is(.item-mobile,.item-quote-mobile){top:0}
-body .l-page .b-comments>.b-comment:not(.b-topic .b-comment){padding:var(--k-3)!important;margin-block:0 10px!important;border:1px solid var(--iv-edge);border-radius:var(--iv-radius)
+body .l-page :is(.b-comments,.comments-loaded)>.b-comment:not(.b-topic .b-comment){padding:var(--k-3)!important;margin-block:0 10px!important;border:1px solid var(--iv-edge);border-radius:var(--iv-radius)
 }
-body .l-page .b-topic .b-comments>.b-comment{border:0!important;box-shadow:none;padding:var(--k-2) 0!important;margin:0!important}
-
+body .l-page .b-topic :is(.b-comments,.comments-loaded)>.b-comment:not(.aside-expanded){box-sizing:border-box;clear:both;min-width:0;padding:var(--k-3) 0!important;margin:0!important;border:0!important;box-shadow:none;background:transparent}
+body .l-page .b-topic :is(.b-comments,.comments-loaded)>.b-comment+.b-comment:not(.aside-expanded){border-top:1px solid var(--k-edge)!important}
+body .l-page :is(.b-comment,.b-topic)>.inner>header .name-date{height:auto;max-height:none;min-width:0;white-space:normal;overflow-wrap:anywhere;flex-wrap:wrap;gap:var(--k-1) var(--k-2)}
+body .l-page :is(.b-comment,.b-topic)>.inner>header .name-date a.name{white-space:normal;overflow-wrap:anywhere;min-width:0;text-decoration:none}
+body .l-page :is(.b-comment,.b-topic)>.inner>header .name-date a.name:hover{color:var(--k-heading)}
+body .l-page :is(.b-comment,.b-topic)>.inner>.body{min-width:0;overflow-wrap:anywhere;line-height:1.5}
+body .l-page .b-comment>.inner>.body :is(img,video){max-width:100%}
+body .l-page .b-comment>.inner>.body .b-quote .b-quote{margin-inline:0;padding-inline:var(--k-2)}
+body .l-page .b-comments+.b-shiki_editor,body .l-page .b-comments>.b-shiki_editor{margin-top:var(--k-3)}
+body .l-page .b-comment>.inner>.buttons{column-gap:var(--k-2)}
+body .l-page .b-comment>.inner>.body .b-replies{text-align:right;overflow-wrap:anywhere}
 
 /* Lucide 0.468.0 - https://github.com/lucide-icons/lucide/blob/0.468.0/LICENSE */
 @supports (mask-image:url("")) {
@@ -3744,7 +3778,7 @@ body :is(a,button,input,textarea,select,[role=button],[tabindex]):focus-visible{
  outline:var(--k-ring)!important;outline-offset:2px
 }
 body :is(.b-button,.b-link_button,button[type=submit],input[type=submit]):not(.cancel,.delete,.danger,.negative,.disabled,:disabled,[aria-disabled=true]){
- background-color:var(--k-button);color:var(--k-on-action);border-radius:var(--k-field);min-height:var(--k-row);box-sizing:border-box
+ background-color:var(--k-button);color:var(--k-on-action);border-radius:var(--k-field);min-height:var(--k-row);box-sizing:border-box;transition:background-color .15s,color .15s,box-shadow .15s
 }
 body :is(.b-button,.b-link_button,button[type=submit],input[type=submit]):not(.cancel,.delete,.danger,.negative,.disabled,:disabled,[aria-disabled=true]):hover{background-color:var(--k-button-hover)}
 body :is(.b-button,.b-link_button,button[type=submit],input[type=submit]):not(.cancel,.delete,.danger,.negative,.disabled,:disabled,[aria-disabled=true]):active{background-color:var(--k-button-down)}
@@ -3857,12 +3891,9 @@ body .l-top_menu-v2 .global-search .field .search-marker{left:6px;pointer-events
 body .l-top_menu-v2 .global-search .field :is(.search-marker,.clear)::before{display:block!important;width:20px;height:20px;margin:0!important;padding:0!important;line-height:20px;vertical-align:top}
 body .l-top_menu-v2 .global-search .field input{box-sizing:border-box;padding-inline:40px 44px;height:40px;line-height:40px}
 @media(min-width:768px){
- body .l-top_menu-v2 .menu-logo{display:flex;align-items:center;gap:var(--k-4);flex:0 0 auto}
- body .l-top_menu-v2 .menu-logo>.logo-container{padding-inline:var(--k-3) var(--k-1);margin:0}
- body .l-top_menu-v2 .menu-logo>.menu-dropdown.main{margin:0;width:auto;min-width:0}
- body .l-top_menu-v2 .menu-dropdown.main>span:not(.mobile){display:flex;align-items:center;gap:0;padding:0 28px 0 var(--k-2);width:auto;max-width:188px;box-sizing:border-box}
- body .l-top_menu-v2 .menu-dropdown.main>span:not(.mobile)>span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
- body .l-top_menu-v2 .menu-dropdown.main>.submenu-triangle::before{flex:none}
+ body .l-top_menu-v2 .menu-logo{flex:0 0 auto}
+ body .l-top_menu-v2 .menu-logo>.logo-container{padding-inline:0 var(--k-1);margin:0}
+
  body .l-top_menu-v2>.menu-icon.desktop,body .l-top_menu-v2>.menu-icon.sign_in{box-sizing:border-box;padding:var(--k-4) var(--k-2)!important;line-height:24px}
  body .l-top_menu-v2 .global-search{position:relative;inset:auto;min-width:0;flex:1 1 auto;padding-inline:var(--k-3);box-sizing:border-box;margin-inline:auto;max-width:calc(var(--k-grid) - 2 * var(--l-margin) + 24px)}
 }
@@ -3922,12 +3953,11 @@ body.p-topics-index .b-hot_topics-v2 .name{min-width:0;overflow:hidden;text-over
 body:is(.p-topics,.p-critiques,.p-clubs,.p-club_pages) .l-page .b-forum>.b-topic:not(.b-topic-minified){box-sizing:border-box;padding:var(--k-3)!important;margin:0 0 var(--k-3)!important;border:1px solid var(--k-edge);box-shadow:none;border-radius:var(--k-lg)}
 body .l-page .b-topic:not(.b-topic-minified)>.inner:not(.is-editing){padding-block:0!important;margin-block:0}
 body .l-page .b-topic-preview>.b-comments{clear:both;margin:var(--k-2) 0 0!important;padding:0!important;border:0!important;box-shadow:none;background:none}
-body .l-page .b-topic-preview>.b-comments>.b-comment:not(.aside-expanded){padding:var(--k-2) 0!important;margin:0!important;border:none!important;background:transparent;box-shadow:none}
 
 body .l-page .b-topic>.inner>.b-status-line{line-height:18px;margin-block:2px 4px;font-size:12px;color:var(--k-muted)}
 body .l-page .b-topic>.inner>header .name-date{min-width:0;line-height:20px}
 body .l-page .b-topic>.inner>header .name-date>a.name{font-size:15px;line-height:20px;font-weight:600}
-body .l-page .b-comment:not(.aside-expanded)>.inner:not(.is-editing){min-height:var(--k-reply)}
+
 body .l-page .b-comment>.inner>header>a>img{width:var(--k-reply)!important;height:var(--k-reply)!important;min-height:var(--k-reply)!important;object-fit:cover;margin:0 var(--k-3) 0 0!important}
 body .l-page .b-comment>.inner>header .name-date{font:400 13px/20px var(--font-main)}
 body .l-page .b-comment>.inner>header .name-date .name{font-weight:600;font-size:14px}
@@ -3935,16 +3965,15 @@ body .l-page .b-comment>.inner>header .time{font-size:12px;color:var(--k-muted)}
 body .l-page .b-comment>.inner>.body .b-quote{margin-block:var(--k-2);padding:var(--k-2) var(--k-3)}
 body .l-page .b-comment>.inner>.body .b-quote:last-child{margin-bottom:0}
 @media(min-width:768px){
- body .l-page .b-comment:not(.aside-expanded)>.inner:not(.is-editing)>.body{margin-left:48px!important;padding-left:0!important}
- body .l-page .b-comment:not(.aside-expanded)>.inner>header:has(>a>img){min-height:20px;margin-left:0;padding-block:0}
+ body .l-page .b-comment:not(.aside-expanded)>.inner:not(.is-editing)>.body{margin-left:calc(var(--k-reply) + var(--k-3))!important;padding-left:0!important}
+ body .l-page .b-comment:not(.aside-expanded)>.inner>header:has(>a>img){min-height:20px;margin-left:0;padding-block:0 var(--k-1)}
 }
 @media(max-width:767px){
  body .l-page .b-comment>.inner>header:has(>a>img){min-height:40px}
  body .l-page .b-comment>.inner>.body{clear:both;margin-left:0!important;padding-left:0!important}
  
 }
-body .l-top_menu-v2 .menu-dropdown.main>span:not(.mobile)>span{margin:0!important;min-width:0}
-body .l-top_menu-v2 .menu-dropdown.main>span:not(.mobile)::before{width:var(--k-icon-md);height:var(--k-icon-md);padding:0!important;margin:0 var(--k-2) 0 0!important}
+
 body .l-top_menu-v2 .menu-dropdown.profile{flex:none;width:auto;min-width:0;margin-inline-start:var(--k-3)}
 body .l-top_menu-v2 .menu-dropdown.profile>span:has(img)>a{font-size:0!important}
 body .l-top_menu-v2 .menu-dropdown.profile>.submenu{left:auto;right:0}
@@ -3967,7 +3996,7 @@ body .l-page .b-comment>.inner>.body .b-height_shortener .shade{left:0}
  body .l-top_menu-v2 .menu-logo{min-width:0}
 }
 @media(min-width:768px) and (max-width:1899px){
- body .l-top_menu-v2 .menu-logo>.menu-dropdown.main{margin-right:0}
+
  body .l-top_menu-v2 .global-search{margin-inline:0;max-width:none;flex:1 1 0}
 }
 @media(min-width:1200px) and (max-width:1899px){
@@ -3982,15 +4011,27 @@ body .l-page .b-user16>.k-peer{flex-shrink:0}
 body .l-page .profile-head .head>.misc:has(>span[data-k-presence=online]:only-child){line-height:16px}
 body .l-page .b-user.detailed .history .event[data-k-registration]:is(:focus-visible,:hover)::after{content:attr(title);position:absolute;z-index:5;left:var(--k-2);bottom:calc(100% - 4px);color:white;background:var(--k-ink);padding:4px 8px;border-radius:var(--k-sm);font:500 12px/18px var(--font-main)}
 body .l-page .b-user.detailed .history .event[data-k-registration]{overflow:visible}
-/* k-theme 2.0.2 | shared controls */
-body :is(.l-page,.b-form,.b-modal,.c-filters,.b-input,dialog) :is(input:not([type]),input:is([type=text],[type=search],[type=email],[type=url],[type=tel],[type=password],[type=number],[type=date],[type=time],[type=datetime-local],[type=month],[type=week]),select,textarea):not(.c-score-input,.c-ms-search,.c-filter-select,[hidden]){box-sizing:border-box;min-width:0;max-width:100%;min-height:var(--k-row);padding:var(--k-2) var(--k-3);border:1px solid var(--k-field-edge);border-radius:var(--k-field);background-color:var(--k-paper);color:var(--k-ink);font:400 13px/18px var(--font-main);box-shadow:none}
-body .b-input select:not([multiple]){padding-inline-end:var(--k-row)}
+/* Shared controls */
+body :is(.l-page,.b-form,.b-modal,.c-filters,.b-input,dialog) :is(input:not([type]),input:is([type=text],[type=search],[type=email],[type=url],[type=tel],[type=password],[type=number],[type=date],[type=time],[type=datetime-local],[type=month],[type=week]),select,textarea):not(.c-score-input,.c-ms-search,.c-filter-select,[hidden]){box-sizing:border-box;min-width:0;max-width:100%;min-height:var(--k-row);padding:var(--k-2) var(--k-field-end,var(--k-3)) var(--k-2) var(--k-2);border:1px solid var(--k-field-edge);border-radius:var(--k-field);background-color:var(--k-paper);color:var(--k-ink);font:400 13px/18px var(--font-main);box-shadow:none}
+body :is(.l-page,.b-form,.b-modal,.b-input,dialog) select:not([multiple],[size],.c-filter-select){appearance:none;height:auto;--k-field-end:var(--k-6);background-image:linear-gradient(45deg,transparent 50%,var(--k-muted) 50%),linear-gradient(135deg,var(--k-muted) 50%,transparent 50%);background-position:right 13px center,right 9px center;background-size:4px 4px;background-repeat:no-repeat}
+body .b-input select:is([id*='birth'],[name*='birth']){width:auto;min-width:0;max-width:100%}
+body .b-input:has(select~select){display:flex;align-items:center;gap:var(--k-1);flex-wrap:wrap}
+body .b-input:has(select~select)>label{flex-basis:100%}
+@supports (appearance:base-select){body .b-input select:not([multiple],[size],.c-filter-select),body .b-input select:not([multiple],[size],.c-filter-select)::picker(select){appearance:base-select}body .b-input select:not([multiple],[size],.c-filter-select)::picker-icon{display:none}body .b-input select::picker(select){background:var(--k-paper);border:1px solid var(--k-field-edge);border-radius:var(--k-field);padding:var(--k-1);box-shadow:0 6px 16px #22252a1a;max-height:18rem;overflow:auto}body .b-input select option{padding:var(--k-2);border-radius:var(--k-sm)}body .b-input select option:is(:hover,:checked,:focus-visible){background:var(--k-orange-100);color:var(--k-heading)}}
 body .b-input textarea{resize:vertical;min-height:calc(2 * var(--k-row))}
 body :is(.l-page,.b-modal,dialog,.b-form) :is(input,textarea,select,.c-ms-control):enabled:hover,body .c-filters .c-ms-control:hover{border-color:var(--k-orange-400)}
 body :is(.l-page,.b-modal,dialog,.b-form) :is(input,textarea,select,.c-ms-control):is(:focus-visible,[aria-expanded=true]){outline:var(--k-ring);outline-offset:2px}
 body :is(.l-page,.b-modal,dialog,.b-form) :is(input,textarea,select,.c-ms-control):is(:user-invalid,[aria-invalid=true],.error){border-color:var(--k-error);outline-color:var(--k-error)}
 body input:is([type=checkbox],[type=radio],[type=range]){accent-color:var(--k-button);cursor:pointer;vertical-align:middle}
-body input:is([type=checkbox],[type=radio]):not([role=switch],.b-radio input){width:var(--k-icon-sm);height:var(--k-icon-sm);margin:0 var(--k-1) 0 0}
+@media(forced-colors:none){
+body :is(.b-input,.b-form,.l-page,.b-modal,dialog) input:is([type=checkbox],[type=radio]):not([role=switch],.b-radio input,.c-ms-option input){appearance:none;display:inline-grid;place-content:center;box-sizing:border-box;width:var(--k-icon-sm);height:var(--k-icon-sm);min-height:0;padding:0;margin:0 var(--k-1) 0 0;border:1px solid #939ba4;border-radius:var(--k-1);background:var(--k-paper);box-shadow:none;vertical-align:-2px;transition:background-color .12s,border-color .12s}
+body :is(.b-input,.b-form,.l-page,.b-modal,dialog) input[type=radio]:not(.b-radio input,.c-ms-option input,[role=switch]){border-radius:50%}
+body :is(.b-input,.b-form,.l-page,.b-modal,dialog) input:is([type=checkbox],[type=radio]):not([role=switch],.b-radio input,.c-ms-option input):is(:checked,[type=checkbox]:indeterminate):enabled{background-color:var(--k-button);border-color:var(--k-button)}
+body :is(.b-input,.b-form,.l-page,.b-modal,dialog) input[type=checkbox]:not([role=switch],.c-ms-option input):checked::before{content:'';width:4px;height:8px;border:solid white;border-width:0 2px 2px 0;transform:translateY(-1px) rotate(45deg)}
+body :is(.b-input,.b-form,.l-page,.b-modal,dialog) input[type=checkbox]:not([role=switch],.c-ms-option input):indeterminate::before{content:'';width:8px;height:2px;background:white;border:0;transform:none}
+body :is(.b-input,.b-form,.l-page,.b-modal,dialog) input[type=radio]:not(.b-radio input,.c-ms-option input):checked::before{content:'';width:6px;height:6px;border-radius:50%;background:white}
+body :is(.b-input,.b-form,.l-page,.b-modal,dialog) input:is([type=checkbox],[type=radio]):not([role=switch],.b-radio input,.c-ms-option input):checked:disabled{background-color:var(--k-disabled)!important}
+}
 body input[type=checkbox][role=switch]{appearance:none;width:var(--k-row);height:var(--k-icon-md);border:2px solid transparent;border-radius:var(--k-lg);background:var(--k-disabled);padding:0}
 body input[type=checkbox][role=switch]::before{content:'';display:block;width:var(--k-icon-sm);height:var(--k-icon-sm);background:white;border-radius:50%}
 body input[type=checkbox][role=switch]:checked{background:var(--k-button)}
@@ -4002,7 +4043,7 @@ body input:disabled{cursor:not-allowed}
 @media (forced-colors:none){
 body input[type=range]{appearance:none;box-sizing:border-box;width:100%;min-width:0;max-width:100%;height:var(--k-row);padding:0;margin:0;border:0;background:transparent;--rail:var(--k-edge);--fill:var(--k-button);--thumb:var(--k-icon-sm)}
 body input[type=range]:enabled:hover{--fill:var(--k-button-hover)}
-body input[type=range]:enabled:active{--thumb:var(--k-icon-md);--fill:var(--k-button-down);cursor:grabbing}
+body input[type=range]:enabled:active{--fill:var(--k-button-down);cursor:grabbing}
 body input[type=range]:disabled{--fill:var(--k-disabled)}
 body input[type=range]::-webkit-slider-runnable-track{height:var(--k-1);border-radius:var(--k-sm);background:var(--rail);clip-path:inset(-16px 0 round 2px)}
 body input[type=range]::-webkit-slider-thumb{appearance:none;width:var(--thumb);height:var(--thumb);margin-top:calc((var(--k-1) - var(--thumb))/2);border-radius:50%;background:var(--fill);box-shadow:-100vmax 0 0 calc(100vmax - var(--thumb) + 1px) var(--fill);clip-path:polygon(32% 0,100% 0,100% 100%,32% 100%,8% 80%,2% calc(50% + 2px),-100vmax calc(50% + 2px),-100vmax calc(50% - 2px),2% calc(50% - 2px),8% 20%)}
@@ -4015,15 +4056,16 @@ body :is(button,input)[type=submit]:not(.cancel,.delete,.danger,.negative,.disab
 body :is(.b-button,.b-link_button,button[type=submit]) :is(svg,i,.icon){color:inherit}
 body :is(.b-button,.b-link_button,button[type=submit]) svg[stroke]:not([stroke=none]){stroke:currentColor}
 body :is(.b-button,.b-link_button,button[type=submit]) svg:not([fill=none]){fill:currentColor}
-body .l-page .b-comments :is(.comments-loader,.messages-postloader){box-sizing:border-box;width:100%;margin:var(--k-2) 0;padding:var(--k-2) var(--k-3);min-height:var(--k-row);font:500 14px/20px var(--font-main);text-align:center;white-space:normal;cursor:pointer;background:var(--k-orange-50);color:var(--k-heading);border:1px solid var(--k-orange-200);border-radius:var(--k-field)}
+body .l-page .b-comments :is(.comments-loader,.messages-postloader){box-sizing:border-box;width:100%;margin:var(--k-2) 0;position:relative;padding:var(--k-2) var(--k-row);min-height:var(--k-row);font:500 14px/18px var(--font-main);text-align:center;white-space:normal;transition:background-color .15s,border-color .15s;cursor:pointer;background:var(--k-orange-50);color:var(--k-heading);border:1px solid var(--k-orange-200);border-radius:var(--k-field)}
+body .l-page .b-comments .comments-loader:has(> :is(.b-ajax,.ajax-loading,.loader))::after,body .l-page .b-comments .comments-loader:empty::after{content:none}
 body .l-page .b-comments :is(.comments-loader,.messages-postloader):hover{background:var(--k-orange-100);border-color:var(--k-orange-400)}
 body .l-page .b-comments :is(.comments-loader,.messages-postloader):active{background:var(--k-orange-200)}
-body .l-page .b-comments :is(.comments-loader,.messages-postloader)::after{content:'';display:inline-block;width:7px;height:7px;margin:0 0 3px var(--k-3);border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+body .l-page .b-comments :is(.comments-loader,.messages-postloader)::after{content:'';position:absolute;right:var(--k-3);top:50%;width:7px;height:7px;margin:-6px 0 0;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
 body .l-page .b-comments :is(.comments-loader,.messages-postloader):is(.loading,.is-loading,[aria-busy=true]){pointer-events:none;opacity:.8}
-body .l-page .b-comments :is(.comments-loader,.messages-postloader):is(.loading,.is-loading,[aria-busy=true])::after{width:var(--k-3);height:var(--k-3);border:2px solid currentColor;border-right-color:transparent;border-radius:50%;vertical-align:middle;animation:k-busy .8s linear infinite}
+body .l-page .b-comments :is(.comments-loader,.messages-postloader):is(.loading,.is-loading,[aria-busy=true])::after{width:var(--k-3);height:var(--k-3);border:2px solid currentColor;border-right-color:transparent;border-radius:50%;margin-top:-8px;animation:k-busy .8s linear infinite}
 @keyframes k-busy{to{transform:rotate(405deg)}}
 @media(prefers-reduced-motion:reduce){body .l-page .b-comments :is(.comments-loader,.messages-postloader)::after{animation:none}}
-body .l-page .b-comments :is(.comments-loader,.messages-postloader):is([hidden],[data-remaining='0'],:empty){display:none}
+body .l-page .b-comments :is(.comments-loader,.messages-postloader):is([hidden],[data-remaining='0']){display:none}
 /* Keep the avatar next to the identity, give activity the whole card. */
 body.p-users .l-page .b-user.detailed .info{position:relative;box-sizing:border-box;min-height:var(--k-person);padding-inline-start:calc(var(--k-person) + var(--k-3))}
 body.p-users .l-page .b-user.detailed .history:not(:empty){border-top:1px solid var(--k-edge);padding-top:var(--k-1);max-height:6lh;overflow:auto;scrollbar-width:thin}
